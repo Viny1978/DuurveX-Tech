@@ -419,6 +419,79 @@ section.block .wrap{padding-block:96px}
 @keyframes aSay{0%,15%{opacity:0}25%,80%{opacity:1}100%{opacity:0}}
 @media (prefers-reduced-motion: reduce){.a-ecg,.a-hold,.a-say{animation:none}.a-ecg{stroke-dasharray:none}}
 
+
+/* Product categories */
+.cat-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 8px}
+.cat-tab{font:600 15px var(--f-body);color:var(--fg);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:background .15s ease,color .15s ease}
+.cat-tab:hover{background:var(--glass-2)}
+.cat-tab i{width:9px;height:9px;border-radius:50%;background:var(--c,#fff);box-shadow:0 0 8px var(--c,#fff)}
+.cat-tab b{font:500 12px var(--f-mono);color:var(--muted)}
+.cat-tab[aria-pressed="true"]{background:#EEF3F6;color:#08111D;border-color:#EEF3F6}
+.cat-tab[aria-pressed="true"] b{color:#4E5D6A}
+.cat-block{--cat:#EEF3F6;margin-top:44px}
+.cat-block[data-cat="healthcare"]{--cat:#3CC9C1}
+.cat-block[data-cat="reliability"]{--cat:#FF6B2C}
+.cat-block[data-cat="industry"]{--cat:#7C8CFF}
+.cat-block[data-cat="community"]{--cat:#F2B64B}
+.cat-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 28px;padding-top:22px;border-top:2px solid var(--cat);margin-bottom:30px}
+.cat-head > div{min-width:0;max-width:760px}
+.cat-chip{display:inline-flex;align-items:center;gap:8px;font:600 12.5px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cat)}
+.cat-chip::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--cat);box-shadow:0 0 10px var(--cat)}
+.cat-head h3{font-size:clamp(24px,2.8vw,34px);margin-top:10px}
+.cat-head p{color:var(--muted);margin-top:8px}
+.cat-link{color:var(--cat);font-weight:600;text-decoration:none;white-space:nowrap}
+.cat-link:hover{text-decoration:underline}
+.cat-block :is(.prod,.app){position:relative;border-top:3px solid var(--cat)!important}
+.cat-tag{position:absolute;top:-12px;right:18px;z-index:3;font:600 10.5px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:#08111D;color:var(--cat);border:1px solid var(--cat);pointer-events:none}
+.prod.tall{grid-row:span 2}
+.prod.side{grid-column:span 2}
+.prod.full{grid-column:1/-1}
+.prod.full,.prod.side{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:30px;row-gap:12px;align-content:center}
+.prod.side{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:22px}
+.prod.full > .anim,.prod.side > .anim{grid-column:1;grid-row:1 / span 8;align-self:center}
+.prod.full > :not(.anim):not(.cat-tag),.prod.side > :not(.anim):not(.cat-tag){grid-column:2}
+.prod.full > .status,.prod.side > .status{align-self:start;justify-self:start}
+.prod.full a.go{text-decoration:none;align-self:start}
+.prod.full a.go:hover{text-decoration:underline}
+.app-icon.hv-icon,.app-icon.fr-icon{width:96px;height:96px;display:grid;place-items:center}
+.hv-icon{background:linear-gradient(140deg,#5C7A34,#2F4A1E)}
+.hv-icon span{font:800 50px "Noto Sans Kannada","Nirmala UI",sans-serif;color:#F6F1E3}
+.fr-icon{background:#FF5A8A;transform:rotate(-6deg);border:4px solid #fff!important}
+.fr-icon span{font:800 36px var(--f-display);color:#fff}
+.hv .anim{background:linear-gradient(180deg,rgba(92,122,52,.25),rgba(0,0,0,.3))}
+.a-swipe{animation:aSwipe 4s ease-in-out infinite}
+@keyframes aSwipe{0%,55%{transform:translateX(0) rotate(0)}70%{transform:translateX(70px) rotate(8deg);opacity:0}71%{transform:translateX(0);opacity:0}85%,100%{opacity:1}}
+.a-bar{transform-box:fill-box;transform-origin:left;animation:aBar 3.5s ease-out infinite}
+@keyframes aBar{0%{transform:scaleX(.1)}40%,100%{transform:scaleX(1)}}
+@media (max-width:980px){.prod.tall{grid-row:auto}}
+@media (max-width:760px){.prod.full,.prod.side{display:flex;flex-direction:column}}
+@media (prefers-reduced-motion: reduce){.a-swipe,.a-bar{animation:none}}
+/* Products menu */
+.nav ul li.has-drop{position:relative}
+.nav ul .caret{font-size:11px;opacity:.7;margin-left:3px}
+.drop{position:absolute;top:100%;left:-12px;margin-top:12px;min-width:240px;padding:8px;background:rgba(8,17,29,.98);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.8);display:none;flex-direction:column;z-index:40}
+.drop::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.has-drop:hover .drop,.has-drop:focus-within .drop{display:flex}
+.nav ul .drop a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:0;white-space:nowrap;font-size:15px}
+.nav ul .drop a:hover{background:var(--glass-2);color:var(--fg);border-bottom-color:transparent}
+.drop i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.drop hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
+.mobile-menu a.sub{display:flex;align-items:center;gap:10px;padding-left:20px;font-size:16px;font-weight:500}
+.mobile-menu a.sub i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+/* Category pages */
+.cat-hero .wrap{padding-block:72px 24px}
+.cat-hero h1{font-size:clamp(36px,5.4vw,66px);font-weight:800;margin-top:14px;max-width:20ch}
+.cat-hero .lede{margin-top:18px}
+.cat-hero .eyebrow{color:var(--cat)}
+.cat-page .cat-block{margin-top:24px}
+.cat-page .cat-head h3,.cat-page .cat-head p{display:none}
+.cat-page .cat-head{margin-bottom:22px}
+.other-cats{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line);align-items:center}
+.other-cats span{font:600 12px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.other-cats a{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--fg);text-decoration:none;font-weight:600}
+.other-cats a:hover{background:var(--glass-2)}
+.other-cats a i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+
 /* Testimonials */
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .quote{margin:0;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:18px}
@@ -486,9 +559,7 @@ section.block .wrap{padding-block:96px}
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#products">Products</a></li>
-      <li><a href="#apps">Apps</a></li>
-      <li><a href="#celebrations">Celebrations</a></li>
+      <li class="has-drop"><a href="#products" aria-haspopup="true">Products<span class="caret">▾</span></a><div class="drop"><a href="#products">All products</a><hr><a href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a></div></li>
       <li><a href="#podcast">Podcast</a></li>
       <li><a href="#webinar">Webinar</a></li>
       <li><a href="#testimonials">Clients</a></li>
@@ -502,7 +573,7 @@ section.block .wrap{padding-block:96px}
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Site menu" hidden>
     <div class="wrap">
-      <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="#apps">Apps</a><a href="#celebrations">Celebrations</a><a href="https://loopline.duurvextech.com">Loopline</a><a href="https://studio.duurvextech.com">Studio</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#testimonials">Clients</a><a href="#feedback">Feedback</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a href="https://loopline.duurvextech.com">Loopline</a><a href="https://studio.duurvextech.com">Studio</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#testimonials">Clients</a><a href="#feedback">Feedback</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
     </div>
   </nav>
 </header>
@@ -604,14 +675,103 @@ section.block .wrap{padding-block:96px}
       <div class="sec-head">
         <div>
           <div class="eyebrow">Products</div>
-          <h2>Our software and apps.</h2>
+          <h2>AI products for healthcare, reliability, industry and community.</h2>
         </div>
-        <p class="lede">Engineering software for reliability teams, and apps built for culture and daily life in Kannada.</p>
+        <p class="lede">Choose a category to see the software, apps and websites built for you.</p>
       </div>
-
-      <div class="group-label">Software &amp; engineering tools</div>
+      <div class="cat-tabs" role="group" aria-label="Filter products by category">
+        <button type="button" class="cat-tab" data-cat="all" aria-pressed="true">All <b>15</b></button>
+        <button type="button" class="cat-tab" data-cat="healthcare" aria-pressed="false" style="--c:#3CC9C1"><i></i>Healthcare <b>4</b></button>
+        <button type="button" class="cat-tab" data-cat="reliability" aria-pressed="false" style="--c:#FF6B2C"><i></i>Reliability <b>3</b></button>
+        <button type="button" class="cat-tab" data-cat="industry" aria-pressed="false" style="--c:#7C8CFF"><i></i>Industry &amp; Work <b>2</b></button>
+        <button type="button" class="cat-tab" data-cat="community" aria-pressed="false" style="--c:#F2B64B"><i></i>Community &amp; Culture <b>6</b></button>
+      </div>
+    <div class="cat-block" data-cat="healthcare" id="healthcare">
+      <div class="cat-head">
+        <div><span class="cat-chip">Healthcare</span><h3>For hospitals, procedure teams and your own health</h3><p>Tools that help hospital teams catch failing devices before they reach the next patient, and apps that help people understand their own bodies.</p></div>
+        <a class="cat-link" href="healthcare/">Open the Healthcare page →</a>
+      </div>
+      <div class="group-label">For hospitals</div>
       <div class="prod-grid">
-        <a class="prod featured" href="pages/ept.html">
+        <a class="prod wide2 qv tall" href="quellvane/"><span class="cat-tag">Healthcare</span>
+          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
+<path d="M0 118 H90 L104 118 L114 88 L126 140 L136 104 L146 118 H250 L264 118 L274 88 L286 140 L296 104 L306 118 H400" fill="none" stroke="rgba(63,208,178,.22)" stroke-width="2"/>
+<path class="a-ecg" d="M0 118 H90 L104 118 L114 88 L126 140 L136 104 L146 118 H250 L264 118 L274 88 L286 140 L296 104 L306 118 H400" fill="none" stroke="#3FD0B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+<g transform="translate(22 30)"><circle r="13" fill="rgba(63,208,178,.15)" stroke="#3FD0B2" stroke-width="1.5"/><rect x="-3.5" y="-7" width="7" height="10" rx="3.5" fill="#3FD0B2"/><path d="M-6 0 a6 6 0 0 0 12 0 M0 6 v3" fill="none" stroke="#3FD0B2" stroke-width="1.5"/>
+<g fill="none" stroke="#3FD0B2" stroke-width="1.5" stroke-linecap="round"><path class="a-ring" style="--d:0s" d="M18 -7 a10 10 0 0 1 0 14"/><path class="a-ring" style="--d:.4s" d="M23 -11 a16 16 0 0 1 0 22"/></g></g>
+<g font-family="IBM Plex Mono,monospace" font-size="10.5">
+<g><rect x="70" y="16" width="96" height="24" rx="7" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)"/><text x="80" y="32" fill="#C4D1DC">LOT 7702 ✓</text></g>
+<g class="a-hold"><rect x="174" y="16" width="118" height="24" rx="7" fill="rgba(217,72,59,.22)" stroke="#FF7A6C"/><text x="184" y="32" fill="#FFB4AA">LOT 1840 · HOLD</text></g>
+<g><rect x="300" y="16" width="92" height="24" rx="7" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)"/><text x="310" y="32" fill="#C4D1DC">LOT 2214 ✓</text></g>
+<text class="a-say" x="70" y="66" fill="#3FD0B2">“Lot 1840 is on hold — please swap it.”</text>
+<text x="8" y="162" fill="#C4D1DC">OR 3 · ROOM READY 10/10</text><text x="300" y="162" fill="#C4D1DC">FRACAS · 8D</text>
+</g></svg></div>
+          <span class="status live-s">Software · 30-day free trial</span>
+          <h3>Quellvane</h3>
+          <div class="acr">Hands-free device reliability for every procedure room</div>
+          <p>From the operating room and cath lab to endoscopy, the ICU and the emergency department: voice prep checklists, lot surveillance, FRACAS and 8D, Weibull, FMEA and reliability growth. Warns teams before a failing lot reaches the next patient. No patient data.</p>
+          <span class="go">Explore &amp; start free trial →</span>
+        </a>
+        <a class="prod wide2 side" href="pages/ai-modulated.html"><span class="cat-tag">Healthcare</span>
+          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice">
+<g class="a-slide"><path d="M0 85 Q48 5 96 85 Q144 5 192 85 Q240 5 288 85 Q336 5 384 85 Q432 5 480 85 Q528 5 576 85 Q624 5 672 85" fill="none" stroke="#7C8CFF" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
+<path d="M0 85 Q48 165 96 85 Q144 165 192 85 Q240 165 288 85 Q336 165 384 85 Q432 165 480 85 Q528 165 576 85 Q624 165 672 85" fill="none" stroke="#7C8CFF" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/></g>
+<g class="a-slide"><path d="M0 85.0 L3 88.9 L6 85.0 L9 73.4 L12 85.0 L15 103.9 L18 85.0 L21 59.6 L24 85.0 L27 115.9 L30 85.0 L33 49.7 L36 85.0 L39 123.3 L42 85.0 L45 45.2 L48 85.0 L51 124.8 L54 85.0 L57 46.7 L60 85.0 L63 120.3 L66 85.0 L69 54.1 L72 85.0 L75 110.4 L78 85.0 L81 66.1 L84 85.0 L87 96.6 L90 85.0 L93 81.1 L96 85.0 L99 88.9 L102 85.0 L105 73.4 L108 85.0 L111 103.9 L114 85.0 L117 59.6 L120 85.0 L123 115.9 L126 85.0 L129 49.7 L132 85.0 L135 123.3 L138 85.0 L141 45.2 L144 85.0 L147 124.8 L150 85.0 L153 46.7 L156 85.0 L159 120.3 L162 85.0 L165 54.1 L168 85.0 L171 110.4 L174 85.0 L177 66.1 L180 85.0 L183 96.6 L186 85.0 L189 81.1 L192 85.0 L195 88.9 L198 85.0 L201 73.4 L204 85.0 L207 103.9 L210 85.0 L213 59.6 L216 85.0 L219 115.9 L222 85.0 L225 49.7 L228 85.0 L231 123.3 L234 85.0 L237 45.2 L240 85.0 L243 124.8 L246 85.0 L249 46.7 L252 85.0 L255 120.3 L258 85.0 L261 54.1 L264 85.0 L267 110.4 L270 85.0 L273 66.1 L276 85.0 L279 96.6 L282 85.0 L285 81.1 L288 85.0 L291 88.9 L294 85.0 L297 73.4 L300 85.0 L303 103.9 L306 85.0 L309 59.6 L312 85.0 L315 115.9 L318 85.0 L321 49.7 L324 85.0 L327 123.3 L330 85.0 L333 45.2 L336 85.0 L339 124.8 L342 85.0 L345 46.7 L348 85.0 L351 120.3 L354 85.0 L357 54.1 L360 85.0 L363 110.4 L366 85.0 L369 66.1 L372 85.0 L375 96.6 L378 85.0 L381 81.1 L384 85.0 L387 88.9 L390 85.0 L393 73.4 L396 85.0 L399 103.9 L402 85.0 L405 59.6 L408 85.0 L411 115.9 L414 85.0 L417 49.7 L420 85.0 L423 123.3 L426 85.0 L429 45.2 L432 85.0 L435 124.8 L438 85.0 L441 46.7 L444 85.0 L447 120.3 L450 85.0 L453 54.1 L456 85.0 L459 110.4 L462 85.0 L465 66.1 L468 85.0 L471 96.6 L474 85.0 L477 81.1 L480 85.0 L483 88.9 L486 85.0 L489 73.4 L492 85.0 L495 103.9 L498 85.0 L501 59.6 L504 85.0 L507 115.9 L510 85.0 L513 49.7 L516 85.0 L519 123.3 L522 85.0 L525 45.2 L528 85.0 L531 124.8 L534 85.0 L537 46.7 L540 85.0 L543 120.3 L546 85.0 L549 54.1 L552 85.0 L555 110.4 L558 85.0 L561 66.1 L564 85.0 L567 96.6 L570 85.0 L573 81.1 L576 85.0 L579 88.9 L582 85.0 L585 73.4 L588 85.0 L591 103.9 L594 85.0 L597 59.6 L600 85.0" fill="none" stroke="#3CC9C1" stroke-width="2" stroke-linejoin="round"/></g>
+<g font-family="IBM Plex Mono,monospace" font-size="10.5"><rect x="8" y="10" width="112" height="22" rx="6" fill="rgba(124,140,255,.16)" stroke="rgba(124,140,255,.45)"/><text x="16" y="25" fill="#C9D0FF">AI ENVELOPE</text><text x="300" y="160" fill="#C4D1DC">MODULATED</text></g>
+</svg></div>
+          <span class="status soon-badge"><i class="soon-dot"></i>Coming soon</span>
+          <h3>AI with Modulated Technology</h3>
+          <div class="acr">AI-MT</div>
+          <span class="go">Learn more →</span>
+        </a>
+        <a class="prod wide2 side" href="pages/msd.html"><span class="cat-tag">Healthcare</span>
+          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
+<line x1="200" y1="8" x2="200" y2="162" stroke="rgba(255,255,255,.35)" stroke-dasharray="5 5"/>
+<g transform="translate(150 85)"><g class="a-spin-slow">
+<g fill="#FF6B2C"><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(0)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(30)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(60)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(90)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(120)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(150)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(180)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(210)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(240)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(270)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(300)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(330)"/></g><circle r="34" fill="#2A1A14" stroke="#FF6B2C" stroke-width="3"/><circle r="10" fill="#FF6B2C"/><line x1="0" y1="-26" x2="0" y2="26" stroke="#FF6B2C" stroke-width="3"/><line x1="-26" y1="0" x2="26" y2="0" stroke="#FF6B2C" stroke-width="3"/></g></g>
+<g transform="translate(250 85)"><g class="a-spin-rev">
+<g fill="#3CC9C1"><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(0)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(30)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(60)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(90)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(120)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(150)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(180)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(210)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(240)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(270)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(300)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(330)"/></g><circle r="34" fill="#102A2A" stroke="#3CC9C1" stroke-width="3"/><circle r="10" fill="#3CC9C1"/><line x1="0" y1="-26" x2="0" y2="26" stroke="#3CC9C1" stroke-width="3"/><line x1="-26" y1="0" x2="26" y2="0" stroke="#3CC9C1" stroke-width="3"/></g></g>
+<g font-family="IBM Plex Mono,monospace" font-size="10.5" fill="#C4D1DC"><text x="12" y="160">SECTION A</text><text x="318" y="160">SECTION A′</text></g>
+</svg></div>
+          <span class="status soon-badge"><i class="soon-dot"></i>Coming soon</span>
+          <h3>Mirror Section Drive</h3>
+          <div class="acr">MSD</div>
+          <span class="go">Learn more →</span>
+        </a>
+      </div>
+      <div class="group-label" style="margin-top:28px">For you</div>
+      <div class="prod-grid">
+        <div class="prod full"><span class="cat-tag">Healthcare</span>
+          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
+<rect x="22" y="12" width="92" height="148" rx="16" fill="#0E1626" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+<rect x="52" y="20" width="32" height="5" rx="2.5" fill="rgba(255,255,255,.25)"/>
+<text x="68" y="62" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9.5" fill="#9DB0BE">TODAY</text>
+<text x="68" y="88" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">152.6</text>
+<text x="68" y="102" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#9DB0BE">lb</text>
+<text x="68" y="116" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8.5" fill="#FFB25C">▲ 1.4 this week</text>
+<path d="M36 140 L50 134 L62 138 L76 128 L88 131 L100 122" fill="none" stroke="#3CC9C1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="30" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="#3CC9C1">WHY? · CLUES FROM YOUR WEEK</text>
+<g font-family="IBM Plex Sans,sans-serif" font-size="12.5">
+<g class="a-chat" style="--d:0s"><rect x="140" y="42" width="240" height="30" rx="10" fill="rgba(60,201,193,.14)" stroke="rgba(60,201,193,.4)"/><text x="152" y="61" fill="#E6F7F4">Sleep was 1 h 20 m shorter</text></g>
+<g class="a-chat" style="--d:1.5s"><rect x="140" y="80" width="240" height="30" rx="10" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.2)"/><text x="152" y="99" fill="#E6EDF3">Steps down 32% since Monday</text></g>
+<g class="a-chat" style="--d:3s"><rect x="140" y="118" width="240" height="30" rx="10" fill="rgba(242,182,75,.14)" stroke="rgba(242,182,75,.45)"/><text x="152" y="137" fill="#FBE3B5">Your voice sounded tired</text></g>
+</g></svg></div>
+          <span class="status live-s">iPhone &amp; Apple Watch · Family beta</span>
+          <h3>BodyClue</h3>
+          <div class="acr">Know why your weight is what it is</div>
+          <p>Log your weight, and BodyClue looks at how your body behaves day to day, such as sleep, activity and changes in your voice, to explain why it moved. No photos and no food diary. For general wellness, not medical advice.</p>
+          <ul><li>iPhone first</li><li>Apple Watch</li><li>No photos</li><li>No food diary</li></ul>
+          <a class="go" href="#contact">Ask to join the beta →</a>
+        </div>
+      </div>
+    </div>
+    <div class="cat-block" data-cat="reliability" id="reliability">
+      <div class="cat-head">
+        <div><span class="cat-chip">Reliability</span><h3>Reliability engineering, from the test lab to your home</h3><p>Software that turns test, field and telemetry data into decisions: EMC, EMI and ESD performance, Weibull, FRACAS and 8D, and predictive maintenance for everyday appliances.</p></div>
+        <a class="cat-link" href="reliability/">Open the Reliability page →</a>
+      </div>
+      <div class="prod-grid">
+        <a class="prod featured" href="pages/ept.html"><span class="cat-tag">Reliability</span>
           <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
 <!-- Radiated EMI: field arcs travelling toward the device -->
 <g fill="none" stroke="#7C8CFF" stroke-width="2" stroke-linecap="round">
@@ -645,7 +805,7 @@ section.block .wrap{padding-block:96px}
           <ul><li>EMC / EMI / ESD</li><li>Performance profiling</li><li>Lightweight agent</li><li>Multi-platform support</li></ul>
           <span class="go">Open EPT →</span>
         </a>
-        <a class="prod unison" href="ept-reliability-suite/">
+        <a class="prod unison" href="ept-reliability-suite/"><span class="cat-tag">Reliability</span>
           <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
 <g font-family="IBM Plex Mono,monospace" font-size="10" fill="#C4D1DC" text-anchor="middle">
 <g><rect x="6" y="14" width="78" height="22" rx="6" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/><text x="45" y="29">SOFTWARE</text></g>
@@ -675,7 +835,34 @@ section.block .wrap{padding-block:96px}
           <p>Software, hardware, telemetry, CAN bus, accelerated &amp; stress and clinical-needs reliability in one project, with every finding drawn into one 8D. Runs in your browser with approved access; your data stays with you.</p>
           <span class="go">Explore &amp; start free trial →</span>
         </a>
-        <div class="prod celeb loop" id="loopline">
+        <div class="prod full"><span class="cat-tag">Reliability</span>
+          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
+<path d="M30 78 L90 30 L150 78 V150 H30Z" fill="#0E1626" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-linejoin="round"/>
+<rect x="74" y="108" width="32" height="42" rx="3" fill="rgba(255,107,44,.18)" stroke="#FF6B2C" stroke-width="1.5"/>
+<g transform="translate(90 70)"><circle class="a-pulse" r="12" fill="none" stroke="#FF6B2C" stroke-width="2"/><circle r="5" fill="#FF6B2C"/></g>
+<g font-family="IBM Plex Sans,sans-serif" font-size="12">
+<text x="172" y="32" fill="#9DB0BE" font-family="IBM Plex Mono,monospace" font-size="10.5">HOME CHECK · 9 APPLIANCES</text>
+<text x="172" y="58" fill="#E6EDF3">Washer</text><rect x="262" y="49" width="120" height="8" rx="4" fill="rgba(255,255,255,.1)"/><rect class="a-bar" x="262" y="49" width="108" height="8" rx="4" fill="#3CC9C1"/>
+<text x="172" y="84" fill="#E6EDF3">Dryer</text><rect x="262" y="75" width="120" height="8" rx="4" fill="rgba(255,255,255,.1)"/><rect class="a-bar" x="262" y="75" width="54" height="8" rx="4" fill="#FF6B2C"/>
+<text x="172" y="110" fill="#E6EDF3">Microwave</text><rect x="262" y="101" width="120" height="8" rx="4" fill="rgba(255,255,255,.1)"/><rect class="a-bar" x="262" y="101" width="96" height="8" rx="4" fill="#3CC9C1"/>
+<g class="a-hold"><rect x="172" y="124" width="210" height="28" rx="8" fill="rgba(217,72,59,.2)" stroke="#FF7A6C"/><text x="184" y="142" fill="#FFB4AA">Shower: mold spotted · clean today</text></g>
+</g></svg></div>
+          <span class="status live-s">iPhone · TestFlight beta</span>
+          <h3>HomeClue</h3>
+          <div class="acr">A health check for your home</div>
+          <p>HomeClue predicts which household appliances are likely to fail next, from the washer, dryer and microwave to the heater, cooler and exhaust fan, and spots mold in the sink, shower, tub and toilet with simple cleaning steps and the right cleaners.</p>
+          <ul><li>Appliance failure warnings</li><li>Mold &amp; fungus check</li><li>Cleaning steps</li></ul>
+          <a class="go" href="#contact">Ask to join the beta →</a>
+        </div>
+      </div>
+    </div>
+    <div class="cat-block" data-cat="industry" id="industry">
+      <div class="cat-head">
+        <div><span class="cat-chip">Industry &amp; Work</span><h3>For industry and the teams that run it</h3><p>AI for hardware and accelerated life testing, and meetings that end in clear decisions with owners and dates.</p></div>
+        <a class="cat-link" href="industry/">Open the Industry &amp; Work page →</a>
+      </div>
+      <div class="prod-grid">
+        <div class="prod celeb loop" id="loopline"><span class="cat-tag">Industry &amp; Work</span>
           <div class="celeb-text">
             <span class="status live-s">New · Free during beta</span>
             <h3>Loopline</h3>
@@ -703,26 +890,7 @@ section.block .wrap{padding-block:96px}
           </div>
           <a class="shot" href="https://loopline.duurvextech.com" aria-label="Open Loopline"><div class="bar"><i></i><i></i><i></i><span>loopline.duurvextech.com</span></div><img src="image/loopline-preview.jpg" alt="The Loopline page: Meetings that end in decisions that stick, with Duurve the Loopline AI in the corner" width="1000" height="625" loading="lazy"></a>
         </div>
-        <a class="prod wide2 qv" href="quellvane/">
-          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
-<path d="M0 118 H90 L104 118 L114 88 L126 140 L136 104 L146 118 H250 L264 118 L274 88 L286 140 L296 104 L306 118 H400" fill="none" stroke="rgba(63,208,178,.22)" stroke-width="2"/>
-<path class="a-ecg" d="M0 118 H90 L104 118 L114 88 L126 140 L136 104 L146 118 H250 L264 118 L274 88 L286 140 L296 104 L306 118 H400" fill="none" stroke="#3FD0B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
-<g transform="translate(22 30)"><circle r="13" fill="rgba(63,208,178,.15)" stroke="#3FD0B2" stroke-width="1.5"/><rect x="-3.5" y="-7" width="7" height="10" rx="3.5" fill="#3FD0B2"/><path d="M-6 0 a6 6 0 0 0 12 0 M0 6 v3" fill="none" stroke="#3FD0B2" stroke-width="1.5"/>
-<g fill="none" stroke="#3FD0B2" stroke-width="1.5" stroke-linecap="round"><path class="a-ring" style="--d:0s" d="M18 -7 a10 10 0 0 1 0 14"/><path class="a-ring" style="--d:.4s" d="M23 -11 a16 16 0 0 1 0 22"/></g></g>
-<g font-family="IBM Plex Mono,monospace" font-size="10.5">
-<g><rect x="70" y="16" width="96" height="24" rx="7" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)"/><text x="80" y="32" fill="#C4D1DC">LOT 7702 ✓</text></g>
-<g class="a-hold"><rect x="174" y="16" width="118" height="24" rx="7" fill="rgba(217,72,59,.22)" stroke="#FF7A6C"/><text x="184" y="32" fill="#FFB4AA">LOT 1840 · HOLD</text></g>
-<g><rect x="300" y="16" width="92" height="24" rx="7" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)"/><text x="310" y="32" fill="#C4D1DC">LOT 2214 ✓</text></g>
-<text class="a-say" x="70" y="66" fill="#3FD0B2">“Lot 1840 is on hold — please swap it.”</text>
-<text x="8" y="162" fill="#C4D1DC">OR 3 · ROOM READY 10/10</text><text x="300" y="162" fill="#C4D1DC">FRACAS · 8D</text>
-</g></svg></div>
-          <span class="status live-s">Software · 30-day free trial</span>
-          <h3>Quellvane</h3>
-          <div class="acr">Hands-free device reliability for every procedure room</div>
-          <p>From the operating room and cath lab to endoscopy, the ICU and the emergency department: voice prep checklists, lot surveillance, FRACAS and 8D, Weibull, FMEA and reliability growth. Warns teams before a failing lot reaches the next patient. No patient data.</p>
-          <span class="go">Explore &amp; start free trial →</span>
-        </a>
-        <a class="prod wide2" href="pages/acei.html">
+        <a class="prod wide2 full" href="pages/acei.html"><span class="cat-tag">Industry &amp; Work</span>
           <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
 <g stroke="rgba(255,255,255,.14)" stroke-width="1">
 <line x1="40" y1="40" x2="110" y2="30"/><line x1="40" y1="40" x2="110" y2="85"/><line x1="40" y1="40" x2="110" y2="140"/><line x1="40" y1="85" x2="110" y2="30"/><line x1="40" y1="85" x2="110" y2="85"/><line x1="40" y1="85" x2="110" y2="140"/><line x1="40" y1="130" x2="110" y2="30"/><line x1="40" y1="130" x2="110" y2="85"/><line x1="40" y1="130" x2="110" y2="140"/>
@@ -739,38 +907,16 @@ section.block .wrap{padding-block:96px}
           <div class="acr">ACEI</div>
           <span class="go">Learn more →</span>
         </a>
-        <a class="prod wide2" href="pages/ai-modulated.html">
-          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice">
-<g class="a-slide"><path d="M0 85 Q48 5 96 85 Q144 5 192 85 Q240 5 288 85 Q336 5 384 85 Q432 5 480 85 Q528 5 576 85 Q624 5 672 85" fill="none" stroke="#7C8CFF" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
-<path d="M0 85 Q48 165 96 85 Q144 165 192 85 Q240 165 288 85 Q336 165 384 85 Q432 165 480 85 Q528 165 576 85 Q624 165 672 85" fill="none" stroke="#7C8CFF" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/></g>
-<g class="a-slide"><path d="M0 85.0 L3 88.9 L6 85.0 L9 73.4 L12 85.0 L15 103.9 L18 85.0 L21 59.6 L24 85.0 L27 115.9 L30 85.0 L33 49.7 L36 85.0 L39 123.3 L42 85.0 L45 45.2 L48 85.0 L51 124.8 L54 85.0 L57 46.7 L60 85.0 L63 120.3 L66 85.0 L69 54.1 L72 85.0 L75 110.4 L78 85.0 L81 66.1 L84 85.0 L87 96.6 L90 85.0 L93 81.1 L96 85.0 L99 88.9 L102 85.0 L105 73.4 L108 85.0 L111 103.9 L114 85.0 L117 59.6 L120 85.0 L123 115.9 L126 85.0 L129 49.7 L132 85.0 L135 123.3 L138 85.0 L141 45.2 L144 85.0 L147 124.8 L150 85.0 L153 46.7 L156 85.0 L159 120.3 L162 85.0 L165 54.1 L168 85.0 L171 110.4 L174 85.0 L177 66.1 L180 85.0 L183 96.6 L186 85.0 L189 81.1 L192 85.0 L195 88.9 L198 85.0 L201 73.4 L204 85.0 L207 103.9 L210 85.0 L213 59.6 L216 85.0 L219 115.9 L222 85.0 L225 49.7 L228 85.0 L231 123.3 L234 85.0 L237 45.2 L240 85.0 L243 124.8 L246 85.0 L249 46.7 L252 85.0 L255 120.3 L258 85.0 L261 54.1 L264 85.0 L267 110.4 L270 85.0 L273 66.1 L276 85.0 L279 96.6 L282 85.0 L285 81.1 L288 85.0 L291 88.9 L294 85.0 L297 73.4 L300 85.0 L303 103.9 L306 85.0 L309 59.6 L312 85.0 L315 115.9 L318 85.0 L321 49.7 L324 85.0 L327 123.3 L330 85.0 L333 45.2 L336 85.0 L339 124.8 L342 85.0 L345 46.7 L348 85.0 L351 120.3 L354 85.0 L357 54.1 L360 85.0 L363 110.4 L366 85.0 L369 66.1 L372 85.0 L375 96.6 L378 85.0 L381 81.1 L384 85.0 L387 88.9 L390 85.0 L393 73.4 L396 85.0 L399 103.9 L402 85.0 L405 59.6 L408 85.0 L411 115.9 L414 85.0 L417 49.7 L420 85.0 L423 123.3 L426 85.0 L429 45.2 L432 85.0 L435 124.8 L438 85.0 L441 46.7 L444 85.0 L447 120.3 L450 85.0 L453 54.1 L456 85.0 L459 110.4 L462 85.0 L465 66.1 L468 85.0 L471 96.6 L474 85.0 L477 81.1 L480 85.0 L483 88.9 L486 85.0 L489 73.4 L492 85.0 L495 103.9 L498 85.0 L501 59.6 L504 85.0 L507 115.9 L510 85.0 L513 49.7 L516 85.0 L519 123.3 L522 85.0 L525 45.2 L528 85.0 L531 124.8 L534 85.0 L537 46.7 L540 85.0 L543 120.3 L546 85.0 L549 54.1 L552 85.0 L555 110.4 L558 85.0 L561 66.1 L564 85.0 L567 96.6 L570 85.0 L573 81.1 L576 85.0 L579 88.9 L582 85.0 L585 73.4 L588 85.0 L591 103.9 L594 85.0 L597 59.6 L600 85.0" fill="none" stroke="#3CC9C1" stroke-width="2" stroke-linejoin="round"/></g>
-<g font-family="IBM Plex Mono,monospace" font-size="10.5"><rect x="8" y="10" width="112" height="22" rx="6" fill="rgba(124,140,255,.16)" stroke="rgba(124,140,255,.45)"/><text x="16" y="25" fill="#C9D0FF">AI ENVELOPE</text><text x="300" y="160" fill="#C4D1DC">MODULATED</text></g>
-</svg></div>
-          <span class="status soon-badge"><i class="soon-dot"></i>Coming soon</span>
-          <h3>AI with Modulated Technology</h3>
-          <div class="acr">AI-MT</div>
-          <span class="go">Learn more →</span>
-        </a>
-        <a class="prod wide2" href="pages/msd.html">
-          <div class="anim" aria-hidden="true"><svg viewBox="0 0 400 170">
-<line x1="200" y1="8" x2="200" y2="162" stroke="rgba(255,255,255,.35)" stroke-dasharray="5 5"/>
-<g transform="translate(150 85)"><g class="a-spin-slow">
-<g fill="#FF6B2C"><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(0)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(30)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(60)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(90)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(120)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(150)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(180)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(210)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(240)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(270)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(300)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(330)"/></g><circle r="34" fill="#2A1A14" stroke="#FF6B2C" stroke-width="3"/><circle r="10" fill="#FF6B2C"/><line x1="0" y1="-26" x2="0" y2="26" stroke="#FF6B2C" stroke-width="3"/><line x1="-26" y1="0" x2="26" y2="0" stroke="#FF6B2C" stroke-width="3"/></g></g>
-<g transform="translate(250 85)"><g class="a-spin-rev">
-<g fill="#3CC9C1"><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(0)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(30)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(60)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(90)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(120)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(150)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(180)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(210)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(240)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(270)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(300)"/><rect x="-6" y="-46" width="12" height="14" rx="2" transform="rotate(330)"/></g><circle r="34" fill="#102A2A" stroke="#3CC9C1" stroke-width="3"/><circle r="10" fill="#3CC9C1"/><line x1="0" y1="-26" x2="0" y2="26" stroke="#3CC9C1" stroke-width="3"/><line x1="-26" y1="0" x2="26" y2="0" stroke="#3CC9C1" stroke-width="3"/></g></g>
-<g font-family="IBM Plex Mono,monospace" font-size="10.5" fill="#C4D1DC"><text x="12" y="160">SECTION A</text><text x="318" y="160">SECTION A′</text></g>
-</svg></div>
-          <span class="status soon-badge"><i class="soon-dot"></i>Coming soon</span>
-          <h3>Mirror Section Drive</h3>
-          <div class="acr">MSD</div>
-          <span class="go">Learn more →</span>
-        </a>
       </div>
-
-
-      <div class="group-label" id="celebrations" style="margin-top:34px">Celebration websites</div>
+    </div>
+    <div class="cat-block" data-cat="community" id="community">
+      <div class="cat-head">
+        <div><span class="cat-chip">Community &amp; Culture</span><h3>For families, festivals and culture</h3><p>Celebrate your moments, keep Yakshagaana and Havyaka Kannada alive, and get the next generation talking with their parents.</p></div>
+        <a class="cat-link" href="community/">Open the Community &amp; Culture page →</a>
+      </div>
+      <div class="group-label" id="celebrations">Celebration websites</div>
       <div class="prod-grid" style="row-gap:22px">
-        <div class="prod celeb">
+        <div class="prod celeb"><span class="cat-tag">Community &amp; Culture</span>
           <div class="celeb-text">
             <span class="status live-s">New · Taking requests</span>
             <h3>DuurveX Celebrations</h3>
@@ -801,7 +947,7 @@ section.block .wrap{padding-block:96px}
           </div>
           <a class="shot" href="https://celebrations.duurvextech.com" aria-label="Open DuurveX Celebrations"><div class="bar"><i></i><i></i><i></i><span>mishkaa.duurvextech.com</span></div><img src="image/celebrations-preview.jpg" alt="A birthday website made by DuurveX Celebrations, with candles to blow out and the birthday girl's photo" width="1000" height="625" loading="lazy"></a>
         </div>
-        <div class="prod celeb studio">
+        <div class="prod celeb studio"><span class="cat-tag">Community &amp; Culture</span>
           <div class="celeb-text">
             <span class="status live-s">New · Early access open</span>
             <h3>DuurveX Studio</h3>
@@ -833,11 +979,10 @@ section.block .wrap{padding-block:96px}
           <a class="shot" href="https://studio.duurvextech.com" aria-label="Open DuurveX Studio"><div class="bar"><i></i><i></i><i></i><span>studio.duurvextech.com</span></div><img src="image/studio-preview.jpg" alt="The DuurveX Studio page: Your celebration. Live in minutes, over a field of party photos" width="1000" height="625" loading="lazy"></a>
         </div>
       </div>
-
       <div class="apps" id="apps">
         <div class="group-label">Apps</div>
         <div class="app-grid">
-          <article class="app app-feature">
+          <article class="app app-feature"><span class="cat-tag">Community &amp; Culture</span>
             <div class="anim app-anim" aria-hidden="true"><svg viewBox="0 0 600 150">
 <defs><linearGradient id="yg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#D9381E"/><stop offset=".6" stop-color="#FF8A1F"/><stop offset="1" stop-color="#F2C14E"/></linearGradient></defs>
 <!-- chende drum -->
@@ -873,7 +1018,7 @@ section.block .wrap{padding-block:96px}
             </div>
           </div>
           </article>
-          <article class="app app-feature kk">
+          <article class="app app-feature kk"><span class="cat-tag">Community &amp; Culture</span>
             <div class="anim app-anim kk-anim" aria-hidden="true"><svg viewBox="0 0 600 150">
 <!-- mango-leaf thorana -->
 <path d="M0 14 Q300 34 600 14" fill="none" stroke="#8B5A2B" stroke-width="2"/>
@@ -911,8 +1056,59 @@ section.block .wrap{padding-block:96px}
             </div>
           </div>
           </article>
+          <article class="app app-feature hv"><span class="cat-tag">Community &amp; Culture</span>
+            <div class="anim app-anim" aria-hidden="true"><svg viewBox="0 0 600 150">
+<g transform="translate(40 18)">
+<rect x="16" y="10" width="150" height="112" rx="14" fill="#2B3A22" transform="rotate(-6 91 66)"/>
+<rect x="8" y="6" width="150" height="112" rx="14" fill="#3A4F2C" transform="rotate(-3 83 62)"/>
+<g class="a-swipe"><rect x="0" y="0" width="150" height="112" rx="14" fill="#F6F1E3"/>
+<text x="75" y="48" text-anchor="middle" font-family="Noto Sans Kannada,Nirmala UI,sans-serif" font-weight="800" font-size="26" fill="#2F4A1E" lang="kn">ಹವ್ಯಕ</text>
+<text x="75" y="72" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="#6B5B3A">havyaka</text>
+<text x="75" y="94" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="11.5" fill="#4E4433">Swipe for the next word</text></g>
+</g>
+<g transform="translate(262 40)"><circle r="24" fill="rgba(242,182,75,.16)" stroke="#F2B64B" stroke-width="1.8"/><rect x="-6" y="-13" width="12" height="18" rx="6" fill="#F2B64B"/><path d="M-11 0 a11 11 0 0 0 22 0 M0 11 v5" fill="none" stroke="#F2B64B" stroke-width="2"/></g>
+<g fill="#F2B64B"><rect class="a-eq" style="--d:0.0s" x="300" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.1s" x="309" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.2s" x="318" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.3s" x="327" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.4s" x="336" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.5s" x="345" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.6s" x="354" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.7s" x="363" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.8s" x="372" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.0s" x="381" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.1s" x="390" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.2s" x="399" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.3s" x="408" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.4s" x="417" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.5s" x="426" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.6s" x="435" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.7s" x="444" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.8s" x="453" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.0s" x="462" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.1s" x="471" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.2s" x="480" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.3s" x="489" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.4s" x="498" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.5s" x="507" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.6s" x="516" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.7s" x="525" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.8s" x="534" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.0s" x="543" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.1s" x="552" y="22" width="5" height="40" rx="2.5"/><rect class="a-eq" style="--d:0.2s" x="561" y="22" width="5" height="40" rx="2.5"/></g>
+<g font-family="IBM Plex Mono,monospace" font-size="11">
+<rect x="250" y="90" width="104" height="26" rx="13" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.2)"/><text x="302" y="107" text-anchor="middle" fill="#E6EDF3">Ghattada mele</text>
+<rect x="362" y="90" width="114" height="26" rx="13" fill="rgba(242,182,75,.18)" stroke="#F2B64B"/><text x="419" y="107" text-anchor="middle" fill="#FBE3B5">Ghattada kelage</text>
+<rect x="484" y="90" width="108" height="26" rx="13" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.2)"/><text x="538" y="107" text-anchor="middle" fill="#E6EDF3">Dakshina Kannada</text>
+<text x="250" y="138" fill="#9DB0BE">NATIVE SPEAKERS RECORDING NEW WORDS</text>
+</g></svg></div>
+            <div class="app-row">
+            <div class="app-icon hv-icon" role="img" aria-label="Havyaka Maataadvanaa? app icon"><span lang="kn">ಹ</span></div>
+            <div class="app-body">
+              <span class="status live-s">Private beta · Web app</span>
+              <h3 class="kn" lang="kn">ಹವ್ಯಕ ಮಾತಾಡ್ವನಾ?</h3>
+              <div class="acr">Havyaka Maataadvanaa? · Let's learn and speak Havyaka language</div>
+              <p>Swipe through word cards with the Kannada word, English reading and meaning, recorded by native speakers from Ghattada mele, Ghattada kelage and Dakshina Kannada. Speakers can record new words in the app, so the language keeps growing.</p>
+              <ul class="chips"><li>Word cards</li><li>Native voices</li><li>Record your words</li><li>3 regional varieties</li></ul>
+            </div>
+          </div>
+          </article>
+          <article class="app app-feature fr"><span class="cat-tag">Community &amp; Culture</span>
+            <div class="anim app-anim" aria-hidden="true"><svg viewBox="0 0 600 150">
+<g transform="translate(70 75) rotate(-8)"><rect x="-52" y="-40" width="104" height="80" rx="20" fill="#FF5A8A" stroke="#FFFFFF" stroke-width="5"/><text x="0" y="16" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="44" fill="#FFFFFF">FR</text></g>
+<g font-family="IBM Plex Sans,sans-serif" font-size="13">
+<g class="a-talk1"><rect x="160" y="20" width="230" height="34" rx="17" fill="rgba(255,90,138,.18)" stroke="#FF5A8A"/><text x="176" y="42" fill="#FFD0DE">Listen to this song first 🎧</text></g>
+<g class="a-talk2"><rect x="350" y="64" width="232" height="34" rx="17" fill="rgba(124,140,255,.18)" stroke="#7C8CFF"/><text x="366" y="86" fill="#D7DCFF">Playing it now. Your rules.</text></g>
+<g class="a-talk1"><rect x="160" y="108" width="150" height="30" rx="15" fill="rgba(255,90,138,.18)" stroke="#FF5A8A"/><text x="176" y="128" fill="#FFD0DE">FR? ok, talk later</text></g>
+</g>
+<g font-family="IBM Plex Mono,monospace" font-size="11"><rect x="440" y="112" width="142" height="26" rx="13" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.2)"/><text x="511" y="129" text-anchor="middle" fill="#E6EDF3">POD CODE · 4821</text></g>
+</svg></div>
+            <div class="app-row">
+            <div class="app-icon fr-icon" role="img" aria-label="FR app icon"><span>FR</span></div>
+            <div class="app-body">
+              <span class="status soon-badge"><i class="soon-dot"></i>Android · Coming soon to Google Play</span>
+              <h3>FR</h3>
+              <div class="acr">Your rules. FR.</div>
+              <p>An app that gets young people and their parents talking again by flipping the usual order: parents follow first, and the young one sets the rules. Use it on one shared phone or on two phones joined with a Pod code.</p>
+              <ul class="chips"><li>Parents follow first</li><li>One or two phones</li><li>Pod code</li><li>Bro Mode</li></ul>
+            </div>
+          </div>
+          </article>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
@@ -1062,7 +1258,7 @@ section.block .wrap{padding-block:96px}
           <div class="fb-field"><label for="fbName">Name</label><input id="fbName" name="name" type="text" placeholder="Your name" autocomplete="name"></div>
           <div class="fb-field"><label for="fbAbout">About</label>
             <select id="fbAbout" name="about">
-              <option>DuurveX-Tech services</option><option>Essential Performance Tool (EPT)</option><option>EPT Reliability Suite</option><option>Quellvane</option><option>Feel the Yakshagaana</option><option>Kaarya-Katle</option><option>Podcast or webinar</option><option>Other</option>
+              <option>DuurveX-Tech services</option><option>Essential Performance Tool (EPT)</option><option>EPT Reliability Suite</option><option>Quellvane</option><option>Feel the Yakshagaana</option><option>Kaarya-Katle</option><option>Loopline</option><option>DuurveX Celebrations or Studio</option><option>BodyClue</option><option>HomeClue</option><option>Havyaka Maataadvanaa?</option><option>FR</option><option>Podcast or webinar</option><option>Other</option>
             </select></div>
           <div class="fb-field full"><label for="fbMsg">Your feedback</label><textarea id="fbMsg" name="message" rows="4" placeholder="What did you like? What should we improve?"></textarea></div>
         </div>
@@ -1116,7 +1312,7 @@ section.block .wrap{padding-block:96px}
       <div>
         <h4>Quick links</h4>
         <nav aria-label="Quick links">
-          <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="#apps">Apps</a><a href="#celebrations">Celebrations</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
+          <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
         </nav>
       </div>
       <div>
@@ -1259,6 +1455,23 @@ section.block .wrap{padding-block:96px}
   })}
   var more=document.getElementById('studioShare');
   if(more&&navigator.share){more.hidden=false;more.addEventListener('click',function(){navigator.share({title:'DuurveX Studio',text:'Make your own celebration website in minutes',url:url}).catch(function(){})})}
+})();
+</script>
+<script>
+/* Product category tabs */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.cat-tab')),blocks=[].slice.call(document.querySelectorAll('.cat-block'));
+  if(!tabs.length)return;
+  function show(c){
+    tabs.forEach(function(t){t.setAttribute('aria-pressed',String(t.getAttribute('data-cat')===c))});
+    blocks.forEach(function(b){b.hidden=!(c==='all'||b.getAttribute('data-cat')===c)});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-cat'))})});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el&&el.closest('.cat-block[hidden]'))show('all');
+  });
 })();
 </script>
 </body></html>
