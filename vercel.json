@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/estateclue", "destination": "https://estateclue-api.vinayak4more.workers.dev/estateclue" },
+    { "source": "/estateclue/:path*", "destination": "https://estateclue-api.vinayak4more.workers.dev/estateclue/:path*" },
+    { "source": "/kitchenclue", "destination": "https://kitchenclue-api.vinayak4more.workers.dev/kitchenclue" },
+    { "source": "/kitchenclue/:path*", "destination": "https://kitchenclue-api.vinayak4more.workers.dev/kitchenclue/:path*" }
+  ]
+}
