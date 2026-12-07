@@ -1292,8 +1292,8 @@ section.block .wrap{padding-block:96px}
           <div class="eyebrow">What our clients say</div>
           <h2>Real feedback from our customers.</h2>
         </div>
-      </div>
-      <div class="quotes">
+      <a class="btn btn-primary" href="https://testimonials.duurvextech.com" style="align-self:end;justify-self:end;width:fit-content">Write a testimonial <span class="arrow">→</span></a> </div>
+      <div class="quotes" id="liveQuotes">
         <figure class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Amazing experience! Great support and professional service.</blockquote><figcaption class="who"><span class="av">A</span>Anders</figcaption></figure>
         <figure class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Very smooth process and excellent results.</blockquote><figcaption class="who"><span class="av">C</span>Calisto</figcaption></figure>
         <figure class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Very helpful team and impressive work!</blockquote><figcaption class="who"><span class="av">E</span>Ebrima</figcaption></figure>
@@ -1604,6 +1604,26 @@ section.block .wrap{padding-block:96px}
   }
   form.addEventListener('submit',function(e){e.preventDefault();ask(q.value);});
   [].forEach.call(root.querySelectorAll('.dv-x'),function(b){b.addEventListener('click',function(){ask(b.textContent);});});
+})();
+</script>
+
+<script>
+/* Live client testimonials (approved by DuurveX-Tech) */
+(function(){
+  var box=document.getElementById('liveQuotes'); if(!box||!window.fetch) return;
+  fetch('https://testimonials.duurvextech.com/api/testimonials').then(function(r){return r.ok?r.json():{items:[]}}).then(function(d){
+    (d.items||[]).slice(0,9).reverse().forEach(function(t){
+      var f=document.createElement('figure'); f.className='quote';
+      var st=document.createElement('div'); st.className='stars'; st.setAttribute('aria-label',t.rating+' stars');
+      st.textContent='\u2605'.repeat(t.rating)+'\u2606'.repeat(5-t.rating);
+      var q=document.createElement('blockquote'); q.textContent=t.message;
+      var w=document.createElement('figcaption'); w.className='who';
+      var av=document.createElement('span'); av.className='av'; av.textContent=(t.name||'A').trim().charAt(0).toUpperCase();
+      var nm=document.createElement('span'); nm.textContent=t.name+(t.project?' \u00b7 '+t.project:'');
+      w.appendChild(av); w.appendChild(nm); f.appendChild(st); f.appendChild(q); f.appendChild(w);
+      box.insertBefore(f, box.firstChild);
+    });
+  }).catch(function(){});
 })();
 </script>
 </body></html>
