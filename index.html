@@ -465,6 +465,21 @@ section.block .wrap{padding-block:96px}
 @media (max-width:980px){.prod.tall{grid-row:auto}}
 @media (max-width:760px){.prod.full,.prod.side{display:flex;flex-direction:column}}
 @media (prefers-reduced-motion: reduce){.a-swipe,.a-bar{animation:none}}
+
+/* Download apps */
+.dl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.dl-app{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto auto;gap:12px 16px;align-items:start;padding:18px;border-radius:18px;border:1px solid var(--line);background:var(--glass);transition:border-color .2s ease,transform .2s ease}
+.dl-app:hover{border-color:rgba(60,201,193,.55);transform:translateY(-2px)}
+.dl-ic{width:64px;height:64px;border-radius:15px;background:var(--glass-2);box-shadow:0 10px 24px -12px rgba(0,0,0,.8)}
+.dl-t{min-width:0}
+.dl-t h3{font-size:19px}
+.dl-t p{color:var(--muted);font-size:14.5px;line-height:1.45;margin-top:4px}
+.gp-btn{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 11px;border-radius:10px;background:#000;color:#fff;border:1px solid rgba(255,255,255,.28);text-decoration:none;line-height:1.05;transition:border-color .15s ease,transform .15s ease}
+.gp-btn:hover{border-color:var(--teal);transform:translateY(-1px)}
+.gp-btn svg{width:18px;height:18px;color:var(--teal)}
+.gp-btn span{display:flex;flex-direction:column;font-weight:600;font-size:15px}
+.gp-btn small{font-size:9.5px;font-weight:500;letter-spacing:.08em;opacity:.85}
+.go.gp-go{display:inline-block}
 /* Products menu */
 .nav ul li.has-drop{position:relative}
 .nav ul .caret{font-size:11px;opacity:.7;margin-left:3px}
@@ -634,7 +649,7 @@ section.block .wrap{padding-block:96px}
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#services">Services</a></li>
-      <li class="has-drop"><a href="#products" aria-haspopup="true">Products<span class="caret">▾</span></a><div class="drop"><a href="#products">All products</a><hr><a href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a></div></li>
+      <li class="has-drop"><a href="#products" aria-haspopup="true">Products<span class="caret">▾</span></a><div class="drop"><a href="#products">All products</a><hr><a href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><hr><a href="#download">Download our apps</a></div></li>
       <li><a href="#podcast">Podcast</a></li>
       <li><a href="#webinar">Webinar</a></li>
       <li><a href="#testimonials">Clients</a></li>
@@ -648,7 +663,7 @@ section.block .wrap{padding-block:96px}
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Site menu" hidden>
     <div class="wrap">
-      <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a href="https://loopline.duurvextech.com">Loopline</a><a href="https://studio.duurvextech.com">Studio</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#testimonials">Clients</a><a href="#feedback">Feedback</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a class="sub" href="#download">Download our apps</a><a href="https://loopline.duurvextech.com">Loopline</a><a href="https://studio.duurvextech.com">Studio</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#testimonials">Clients</a><a href="#feedback">Feedback</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
     </div>
   </nav>
 </header>
@@ -896,12 +911,12 @@ section.block .wrap{padding-block:96px}
 <text x="172" y="110" fill="#E6EDF3">Microwave</text><rect x="262" y="101" width="120" height="8" rx="4" fill="rgba(255,255,255,.1)"/><rect class="a-bar" x="262" y="101" width="96" height="8" rx="4" fill="#3CC9C1"/>
 <g class="a-hold"><rect x="172" y="124" width="210" height="28" rx="8" fill="rgba(217,72,59,.2)" stroke="#FF7A6C"/><text x="184" y="142" fill="#FFB4AA">Shower: mold spotted · clean today</text></g>
 </g></svg></div>
-          <span class="status live-s">iPhone · TestFlight beta</span>
+          <span class="status live-s">Android · On Google Play</span>
           <h3>HomeClue</h3>
           <div class="acr">A health check for your home</div>
           <p>HomeClue predicts which household appliances are likely to fail next, from the washer, dryer and microwave to the heater, cooler and exhaust fan, and spots mold in the sink, shower, tub and toilet with simple cleaning steps and the right cleaners.</p>
           <ul><li>Appliance failure warnings</li><li>Mold &amp; fungus check</li><li>Cleaning steps</li></ul>
-          <a class="go" href="#contact">Ask to join the beta →</a>
+          <a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.homeclue" target="_blank" rel="noopener">Get it on Google Play →</a>
         </div>
       </div>
     </div>
@@ -918,7 +933,7 @@ section.block .wrap{padding-block:96px}
             <div class="acr">Meetings that <span class="close">CLOSE</span> the loop</div>
             <p>Prep the agenda, meet on the built-in video call or take voice notes, and Loopline turns what people say into decisions and actions with owners and dates. Its confidence check flags what is still tentative or blocked, it emails everyone the summary, and it follows up until every action is verified done. Meet Duurve, your Loopline AI and remover of meeting obstacles.</p>
             <ul><li>Video calls built in</li><li>Transcripts in any language</li><li>Confidence check</li><li>Duurve AI</li><li>Summary emails &amp; reminders</li><li>Work, family, school &amp; real estate</li></ul>
-            <a class="go" href="https://loopline.duurvextech.com">Open Loopline &amp; start free →</a>
+            <a class="go" href="https://loopline.duurvextech.com">Open Loopline &amp; start free →</a><a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.loopline" target="_blank" rel="noopener">Get the Android app on Google Play →</a>
             <div class="share" aria-label="Share Loopline">
               <a class="qr" href="image/loopline-qr.png" download="Loopline-QR.png" title="Download the QR code">
                 <img src="image/loopline-qr.svg" alt="QR code that opens loopline.duurvextech.com" width="104" height="104">
@@ -1069,7 +1084,7 @@ section.block .wrap{padding-block:96px}
               <h3>Feel the Yakshagaana</h3>
               <p>A streaming app made only for Yakshagaana. Search Internet Archive, podcasts, YouTube and more, with every result filtered to Yakshagaana in English and Kannada, including Tenku and Badagu tittu and Talamaddale.</p>
               <ul class="chips"><li>Lock-screen audio</li><li>Unlimited playlists</li><li>Dark &amp; light themes</li><li>No account needed</li></ul>
-              <a class="go" href="https://feeltheyakshagaana.com">feeltheyakshagaana.com →</a>
+              <a class="go" href="https://feeltheyakshagaana.com">feeltheyakshagaana.com →</a><a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.feeltheyakshagaana" target="_blank" rel="noopener">Get it on Google Play →</a>
             </div>
           </div>
           </article>
@@ -1108,6 +1123,7 @@ section.block .wrap{padding-block:96px}
               <div class="acr">Kaarya-Katle · ದಿನಚರಿ ನೆನಪಿಸೋ ಆ್ಯಪ್</div>
               <p>A Kannada app for iPhone and Android for the Havyaka daily routine: dinachari, tota, kārya and hiriyara tithi, festivals from Chaitra to Phalguna, tithi fasts and daily prayers. It works fully offline, with the panchanga calculated on the phone.</p>
               <ul class="chips" lang="kn"><li>ಇಂದು</li><li>ತೋಟ</li><li>ಕಾರ್ಯ</li><li>ಹಬ್ಬ</li><li>ಪಂಚಾಂಗ</li><li>ದಿನಚರಿ</li></ul>
+              <a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.kaaryakatle" target="_blank" rel="noopener">Get it on Google Play →</a>
             </div>
           </div>
           </article>
@@ -1132,11 +1148,12 @@ section.block .wrap{padding-block:96px}
             <div class="app-row">
             <div class="app-icon hv-icon" role="img" aria-label="Havyaka Maataadvanaa? app icon"><span lang="kn">ಹ</span></div>
             <div class="app-body">
-              <span class="status live-s">Private beta · Web app</span>
+              <span class="status live-s">Android · On Google Play</span>
               <h3 class="kn" lang="kn">ಹವ್ಯಕ ಮಾತಾಡ್ವನಾ?</h3>
               <div class="acr">Havyaka Maataadvanaa? · Let's learn and speak Havyaka language</div>
               <p>Swipe through word cards with the Kannada word, English reading and meaning, recorded by native speakers from Ghattada mele, Ghattada kelage and Dakshina Kannada. Speakers can record new words in the app, so the language keeps growing.</p>
               <ul class="chips"><li>Word cards</li><li>Native voices</li><li>Record your words</li><li>3 regional varieties</li></ul>
+              <a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.havyaka" target="_blank" rel="noopener">Get it on Google Play →</a>
             </div>
           </div>
           </article>
@@ -1153,11 +1170,12 @@ section.block .wrap{padding-block:96px}
             <div class="app-row">
             <div class="app-icon fr-icon" role="img" aria-label="FR app icon"><span>FR</span></div>
             <div class="app-body">
-              <span class="status soon-badge"><i class="soon-dot"></i>Android · Coming soon to Google Play</span>
+              <span class="status live-s">Android · On Google Play</span>
               <h3>FR</h3>
               <div class="acr">Your rules. FR.</div>
               <p>An app that gets young people and their parents talking again by flipping the usual order: parents follow first, and the young one sets the rules. Use it on one shared phone or on two phones joined with a Pod code.</p>
               <ul class="chips"><li>Parents follow first</li><li>One or two phones</li><li>Pod code</li><li>Bro Mode</li></ul>
+              <a class="go gp-go" href="https://play.google.com/store/apps/details?id=com.duurvextech.fr" target="_blank" rel="noopener">Get it on Google Play →</a>
             </div>
           </div>
           </article>
@@ -1169,6 +1187,26 @@ section.block .wrap{padding-block:96px}
 
 
   <!-- PODCAST -->
+  <!-- DOWNLOAD APPS -->
+  <section class="block sky g-teal" id="download">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Download</div><h2>Get our apps</h2></div><p class="lede">11 DuurveX-Tech apps, live now on Google Play. Tap one to open it in the store and install.</p></div>
+      <div class="dl-grid">
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphYj_DJMtc2iUTQQuzqIRZU-3YhWEjhFZU60KTNZoe1C6dBUEmJgctkqcPPfI08XFkGFLtY3yY9bGqtoMJw0cODy76MQWEUG=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>Loopline</h3><p>Meetings that end in decisions: owners, dates and follow-ups captured for you.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.loopline" target="_blank" rel="noopener" aria-label="Get Loopline on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphbwZql2zSv1fbU-gFInE6WQOBJL7DmZtlpF8bEMbZ4Mj9EZWQciPDB4CdSAZPx5ynIakR9X1-lBCI-eLt4L4oZO0T49A5s=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>HomeClue</h3><p>Hear trouble before it breaks: appliance checks, mold scans and upkeep.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.homeclue" target="_blank" rel="noopener" aria-label="Get HomeClue on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphardDr72bPDsBnfBItUrrV8JVwLinWo5G43qwREcplH-FAwrPiHpYvbY579yFNkEBe6Bno7yGA3v_MjaR8JLq5QlPjkjGY=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>EstateClue AI</h3><p>See what a home will cost to fix before you buy. AI reads any tour or listing.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.estateclue" target="_blank" rel="noopener" aria-label="Get EstateClue AI on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphbv_EOnmj_sCa3MMVPBQNpfoy9tAqJB6l7yXyjyRPxXH7NQbmt2YI8m2_Vi7IkPoOhumFu0xfGHGSHC-5AA02oAY3RMEA=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>KitchenClue AI</h3><p>Any recipe, anywhere. Cook it with Shweta, your AI Kitchen Agent, by voice.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.kitchenclue" target="_blank" rel="noopener" aria-label="Get KitchenClue AI on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphZGTqtP8_OwSsJEjPfDsoHDrY3c6RqZbhPeuXp317J_CYpI2y8uby5zBoRJA0uji6nDPh-lQxKsyXflQGhvyz0ZpGbS3JQ=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>WaterClue</h3><p>See your water in a new light. Camera + flashlight clues for every tap at home.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.waterclue" target="_blank" rel="noopener" aria-label="Get WaterClue on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphbyXAy8l51Ck41hdBYT0__ZdjXE5HwI7c9qlZZc6ZQdrOeF2ai9-Cd7arf3TkeHDxZJrlgA7wxHKG-14oFvpUkifC98oQ=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>CatchClue</h3><p>Count your feed swipes, see your trend, and catch the clues behind your scroll.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.catchclue" target="_blank" rel="noopener" aria-label="Get CatchClue on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphbCUIfyhODzOOKBthXTwv5XYQAU-hvxn945bqwEW7BpNV9sbPOkLHpbD2lU_l7UAGbO6tdo9_Q1MfEblmr_bne7jWpzAnY=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>Pool2School</h3><p>School carpool made easy: leave-home alerts, one-tap swaps and school calendar.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.pool2school" target="_blank" rel="noopener" aria-label="Get Pool2School on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphbLbufwoU0OimKzDuQhbtayZLAknKxaqipIzkM-1NCxrEtGukfcReftCpBI0ckXEpTXpg1dLqWkoMjmwdWw42YvZCIxUg=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>FR: Your Rules</h3><p>Teens lead, parents follow. Quests and family games that build trust for real.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.fr" target="_blank" rel="noopener" aria-label="Get FR: Your Rules on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphaij1ZgdB2JD9TGBfRLHk2chx0fkEZSNVZjWb2ZgRa6cJw89qyXcyghZ8MTt19_I0XDNxIa_AXSnUwcRgC6yzlaHDo6Hg=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>Feel the Yakshagaana</h3><p>Find and listen to Yakshagaana: prasangas, bhagavatike and talamaddale.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.feeltheyakshagaana" target="_blank" rel="noopener" aria-label="Get Feel the Yakshagaana on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphYr9TnmujqFbXvK1R-mdyZ4wuYpmG2jR7g-U7JhSv6tHTfqY-ZIvhx1nq8jee4yzFxNdh9VJI85K5SOZIgspBPS2sUB_Q=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>Kaarya-Katle</h3><p>Puja, garden, festival, tithi-fast memories and your town’s almanac, in Kannada.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.kaaryakatle" target="_blank" rel="noopener" aria-label="Get Kaarya-Katle on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+        <article class="dl-app"><img class="dl-ic" src="https://play-lh.googleusercontent.com/pcsb/AEecphYTQ1I69NTywG2idnUjFPitU-bK-mPWunMQ-XcjgSslfnVbSuz4m1t-Dx5AlHRZ5ZVLhYl5lnckx5mZI2_1VL9kIMYCWaE=s128" width="64" height="64" alt="" loading="lazy" decoding="async"><div class="dl-t"><h3>Havyaka Maataadvanaa?</h3><p>Learn Havyaka Kannada with an AI tutor, Havyaka recipes and daily adike rates.</p></div><a class="gp-btn" href="https://play.google.com/store/apps/details?id=com.duurvextech.havyaka" target="_blank" rel="noopener" aria-label="Get Havyaka Maataadvanaa? on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>GET IT ON</small>Google Play</span></a></article>
+      </div>
+    </div>
+  </section>
+
   <section class="block sky g-orange" id="podcast">
     <div class="wrap">
       <div class="pod">
@@ -1367,7 +1405,7 @@ section.block .wrap{padding-block:96px}
       <div>
         <h4>Quick links</h4>
         <nav aria-label="Quick links">
-          <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
+          <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a class="sub" href="healthcare/"><i style="--c:#3CC9C1"></i>Healthcare</a><a class="sub" href="reliability/"><i style="--c:#FF6B2C"></i>Reliability</a><a class="sub" href="industry/"><i style="--c:#7C8CFF"></i>Industry &amp; Work</a><a class="sub" href="community/"><i style="--c:#F2B64B"></i>Community &amp; Culture</a><a class="sub" href="#download">Download our apps</a><a href="#podcast">Podcast</a><a href="#webinar">Webinar</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
         </nav>
       </div>
       <div>
