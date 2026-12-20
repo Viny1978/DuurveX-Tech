@@ -42,7 +42,8 @@
     pop.addEventListener("mouseenter", function () { clearInterval(timer); if (cnt) cnt.textContent = ""; }, { once: true });
     pop.addEventListener("touchstart", function () { clearInterval(timer); if (cnt) cnt.textContent = ""; }, { once: true, passive: true });
   }
-  if (!seenRecently()) setTimeout(open, 1200); else showFab();
+  var force = /[?&]guide=1/.test(location.search);  // add ?guide=1 to the address to always show the popup (for testing)
+  if (force || !seenRecently()) setTimeout(open, 1200); else showFab();
   document.getElementById("dxPopX").onclick = close;
   document.getElementById("dxPopLater").onclick = close;
   document.getElementById("dxPopDl").addEventListener("click", function () { setTimeout(close, 300); });
