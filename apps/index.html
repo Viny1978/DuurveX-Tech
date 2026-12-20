@@ -801,5 +801,6 @@ section.block .wrap{padding-block:96px}
 <script>
 (function(){var url='https://www.duurvextech.com/apps/',copy=document.getElementById('appsCopy');if(copy){copy.addEventListener("click",function(){function done(t){copy.textContent=t;setTimeout(function(){copy.textContent="Copy link"},1800)}function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById('appsLink'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");done("Copied!")}catch(e){done("Press Ctrl+C")}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){done("Copied!")},fb)}else{fb()}})}var m=document.getElementById('appsShare');if(m&&navigator.share){m.hidden=false;m.addEventListener("click",function(){navigator.share({title:"Duurve App Stop",text:'Duurve App Stop: get what you want. All DuurveX-Tech apps in one place',url:url}).catch(function(){})})}})();
 </script>
+<script src="/pocket-guide.js" defer></script>
 </body>
 </html>
