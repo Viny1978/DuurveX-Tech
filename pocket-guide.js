@@ -39,8 +39,6 @@
       if (cnt) cnt.textContent = "Closing in " + left + " s · the guide stays in the bar at the top";
       if (left <= 0) close();
     }, 1000);
-    pop.addEventListener("mouseenter", function () { clearInterval(timer); if (cnt) cnt.textContent = ""; }, { once: true });
-    pop.addEventListener("touchstart", function () { clearInterval(timer); if (cnt) cnt.textContent = ""; }, { once: true, passive: true });
   }
   var force = /[?&]guide=1/.test(location.search);  // add ?guide=1 to the address to always show the popup (for testing)
   if (force || !seenRecently()) setTimeout(open, 1200); else showFab();
