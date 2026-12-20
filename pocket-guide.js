@@ -49,4 +49,16 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
 })();
 
+
+  /* ---- Google Analytics 4 tracking ---- */
+  function ga(name, params) {
+    try { if (typeof window.gtag === "function") window.gtag("event", name, Object.assign({ transport_type: "beacon", page_path: location.pathname }, params || {})); } catch (e) {}
+  }
+  [["dx-guide-bar", "top_bar"], ["dx-dl", "popup"], ["dx-fab", "corner_button"]].forEach(function (p) {
+    var el = document.querySelector("." + p[0]);
+    if (el) el.addEventListener("click", function () { ga("pocket_guide_download", { source: p[1] }); });
+  });
+  new MutationObserver(function (m, obs) {
+    if (document.getElementById("dxPop").classList.contains("dx-open")) { ga("pocket_guide_popup_shown"); obs.disconnect(); }
+  }).observe(document.getElementById("dxPop"), { attributes: true, attributeFilter: ["class"] });
 })();
