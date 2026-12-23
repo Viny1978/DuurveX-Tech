@@ -18,8 +18,8 @@ button{cursor:pointer;font-weight:600}button[aria-pressed=true]{background:var(-
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-.tabs{display:flex;gap:4px;align-items:center;background:#120718;color:#ffeec4;padding:8px max(5vw,16px)}.tabs button{border-color:transparent;padding:6px 12px;white-space:nowrap}.tabs button[aria-current]{background:#f9bf2e;color:#2a0509}.tabs select{margin-left:auto;border-color:#ffeec455;flex:0 1 112px;padding:6px 8px}body.person .tabs{display:none}#tlogo{margin-left:auto;flex:none;display:block;height:44px}#tlogo img{display:block;height:44px;width:auto}#lang2:not([hidden])+#tlogo{margin-left:8px}@media(max-width:560px){#lang2:not([hidden])+#tlogo{display:none}}@media(max-width:374px){#tlogo,#tlogo img{height:36px}.tabs button{padding:6px 9px}}
-.foot{background:#120718;color:#ffeec4;padding:36px max(5vw,16px) 120px;text-align:center}.foot .in{max-width:760px}.foot a{color:#f9bf2e}.foot img{display:block;margin:0 auto 16px;width:210px;height:auto}.foot .row{justify-content:center;gap:4px 22px}.foot .row a,.foot summary{min-height:44px;display:inline-flex;align-items:center}.foot details{border-top:1px solid #ffeec433;margin-top:10px;text-align:left}.foot summary{font-weight:700;cursor:pointer;width:100%}.foot summary::before{content:'+';width:22px;font-size:20px}.foot details[open] summary::before{content:'−'}.foot details p{margin:0 0 12px;max-width:70ch}#cpl{margin-top:18px}
+.tabs{display:flex;gap:4px;align-items:center;background:#120718;color:#ffeec4;padding:4px max(5vw,16px);min-height:76px}.tabs button{border-color:transparent;padding:6px 12px;white-space:nowrap}.tabs button[aria-current]{background:#f9bf2e;color:#2a0509}.tabs select{margin-left:auto;border-color:#ffeec455;flex:0 1 112px;padding:6px 8px}body.person .tabs{display:none}#tlogo{margin-left:auto;flex:none;display:block;height:68px}#tlogo img{display:block;height:68px;width:auto}#lang2:not([hidden])+#tlogo{margin-left:8px}@media(max-width:560px){#lang2:not([hidden])+#tlogo{display:none}}@media(max-width:374px){#tlogo,#tlogo img{height:62px}.tabs button{padding:6px 9px}}
+.foot{background:#120718;color:#ffeec4;padding:36px max(5vw,16px) 120px;text-align:center}.foot .in{max-width:760px}.foot a{color:#f9bf2e}.foot img{display:block;margin:0 auto 14px;width:min(300px,76vw);height:auto}.foot .row{justify-content:center;gap:4px 22px}.foot .row a,.foot summary{min-height:44px;display:inline-flex;align-items:center}.foot details{border-top:1px solid #ffeec433;margin-top:10px;text-align:left}.foot summary{font-weight:700;cursor:pointer;width:100%}.foot summary::before{content:'+';width:22px;font-size:20px}.foot details[open] summary::before{content:'−'}.foot details p{margin:0 0 12px;max-width:70ch}#cpl{margin-top:18px}
 body.learn>section:not(.sch),body.learn>header{display:none}body:not(.learn) .sch{display:none}
 </style>
 <style>
@@ -28,10 +28,10 @@ body.learn>section:not(.sch),body.learn>header{display:none}body:not(.learn) .sc
 #dgo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}#dgo button{font-size:15px;line-height:1.2;padding:6px 8px;border-color:#3d071055}#dpan a{color:#b0101f;font-weight:700;display:inline-block;margin-top:12px}
 </style>
 <div id="duurve"><section id="dpan" role="dialog" aria-labelledby="dt" hidden><button id="dx">✕</button><h2 id="dt"></h2><div id="dlog" aria-live="polite"></div><form id="dask" autocomplete="off"><input id="dqn" maxlength="140" enterkeyhint="send"><button id="dsend"></button></form><div id="dgo"></div><a href="https://www.duurvextech.com/" target="_blank" rel="noopener">www.duurvextech.com</a></section><button id="dfab" aria-haspopup="dialog" aria-expanded="false" aria-controls="dpan"><picture><source srcset="duurve.png" media="(prefers-reduced-motion: reduce)"><img src="duurve.gif" alt="" width="88" height="89"></picture><span id="dlab"></span></button></div>
-<nav class="tabs"><button id="tab0"></button><button id="tab1"></button><select id="lang2" hidden></select><a id="tlogo" href="https://www.duurvextech.com/" aria-label="DuurveX-Tech"><img src="logo.png" alt="DuurveX-Tech" width="89" height="46"></a></nav>
+<nav class="tabs"><button id="tab0"></button><button id="tab1"></button><select id="lang2" hidden></select><a id="tlogo" href="https://www.duurvextech.com/" aria-label="DuurveX-Tech"><picture><source srcset="logo.png" media="(prefers-reduced-motion: reduce)"><img src="logo.webp" alt="DuurveX-Tech" width="81" height="68"></picture></a></nav>
 
 <style>
-.hero{--ink:#ffeec4;--kum:#f9bf2e;--line:#ffeec455;--bg:#1a0820;position:relative;height:calc(100vh - 60px);height:calc(100svh - 60px);min-height:520px;max-height:1100px;background:#120718;color:var(--ink);overflow:hidden}
+.hero{--ink:#ffeec4;--kum:#f9bf2e;--line:#ffeec455;--bg:#1a0820;position:relative;height:calc(100vh - 76px);height:calc(100svh - 76px);min-height:520px;max-height:1100px;background:#120718;color:var(--ink);overflow:hidden}
 #sol{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 .hero .ov{position:absolute;left:max(5vw,16px);right:max(5vw,16px);pointer-events:none;text-shadow:0 1px 8px #12071c}.hero .ov button,.hero .ov a{pointer-events:auto}
 .hero .up1{top:22px}.hero .up1{top:14px}.hero .dn{bottom:12px;display:grid;gap:8px}.hero h1{font-size:clamp(24px,3vw,38px)}.hero .td{font-size:16px;margin-top:3px;line-height:1.3;max-width:calc(100% - 116px)}
@@ -237,7 +237,7 @@ body.person .main,body.person .live,body.person #bfind,body.person #borr,body.pe
 
 <script src="astronomy.js"></script>
 <script src="store.js"></script>
-<footer class="foot"><div class="in"><a href="https://www.duurvextech.com/"><img src="logo.png" alt="DuurveX-Tech" width="480" height="248" loading="lazy"></a>
+<footer class="foot"><div class="in"><a href="https://www.duurvextech.com/"><picture><source srcset="logo.png" media="(prefers-reduced-motion: reduce)"><img src="logo.webp" alt="DuurveX-Tech" width="354" height="298" loading="lazy"></picture></a>
  <div class="row"><a href="https://www.duurvextech.com/">www.duurvextech.com</a><a href="mailto:contact@duurvextech.com">contact@duurvextech.com</a></div>
  <details id="privacy"><summary id="pvh"></summary><div id="pvt"></div></details><details id="copyright"><summary id="cph"></summary><div id="cpt"></div></details><p id="cpl"></p></div></footer>
 <script src="engine.js"></script>
