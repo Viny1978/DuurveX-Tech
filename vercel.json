@@ -1,4 +1,8 @@
 {
+  "redirects": [
+    { "source": "/duurve-bhavishya", "destination": "/duurve-panchanga", "permanent": false },
+    { "source": "/duurve-bhavishya/:path*", "destination": "/duurve-panchanga/:path*", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/estateclue", "destination": "https://estateclue-api.vinayak4more.workers.dev/estateclue" },
     { "source": "/estateclue/:path*", "destination": "https://estateclue-api.vinayak4more.workers.dev/estateclue/:path*" },

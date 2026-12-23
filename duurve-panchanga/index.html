@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Duurve Bhavishya</title>
-<base href="/duurve-bhavishya/"><meta name="description" content="Duurve Bhavishya: live panchanga, bhavishya, jataka, festivals and planets, in nine languages."><meta property="og:title" content="Duurve Bhavishya"><meta property="og:description" content="Live panchanga, bhavishya, jataka, festivals and planets, in nine languages."><meta property="og:image" content="https://www.duurvextech.com/duurve-bhavishya/preview.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="DuurveX-Tech"><meta property="og:url" content="https://www.duurvextech.com/duurve-bhavishya/"><link rel="canonical" href="https://www.duurvextech.com/duurve-bhavishya/"><meta name="theme-color" content="#120718"><link rel="icon" type="image/png" href="duurve.png"><link rel="manifest" href="manifest.webmanifest">
+<html lang="en"><head><meta charset="utf-8"><title>Duurve Panchanga</title>
+<base href="/duurve-panchanga/"><meta name="description" content="Duurve Panchanga: live panchanga, bhavishya, jataka, festivals and planets, in nine languages."><meta property="og:title" content="Duurve Panchanga"><meta property="og:description" content="Live panchanga, bhavishya, jataka, festivals and planets, in nine languages."><meta property="og:image" content="https://www.duurvextech.com/duurve-panchanga/preview.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="DuurveX-Tech"><meta property="og:url" content="https://www.duurvextech.com/duurve-panchanga/"><link rel="canonical" href="https://www.duurvextech.com/duurve-panchanga/"><meta name="theme-color" content="#120718"><link rel="icon" type="image/png" href="duurve.png"><link rel="manifest" href="manifest.webmanifest">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="fonts/anek.css">
 <style>
 :root{color-scheme:light dark;--tur:light-dark(#f7b719,#3b0a10);--ink:light-dark(#3d0710,#ffe3a1);--kum:light-dark(#b0101f,#ff6a55);--bg:light-dark(#fff,#220609);--soft:light-dark(#fdeebf,#4a1118);--line:light-dark(#3d071030,#ffe3a130);--on:light-dark(#fff,#2a0509)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -18,7 +18,8 @@ button{cursor:pointer;font-weight:600}button[aria-pressed=true]{background:var(-
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-.tabs{display:flex;gap:4px;align-items:center;background:#120718;color:#ffeec4;padding:8px max(5vw,16px)}.tabs button{border-color:transparent;padding:6px 12px;white-space:nowrap}.tabs button[aria-current]{background:#f9bf2e;color:#2a0509}.tabs select{margin-left:auto;border-color:#ffeec455;flex:0 1 112px;padding:6px 8px}body.person .tabs{display:none}
+.tabs{display:flex;gap:4px;align-items:center;background:#120718;color:#ffeec4;padding:8px max(5vw,16px)}.tabs button{border-color:transparent;padding:6px 12px;white-space:nowrap}.tabs button[aria-current]{background:#f9bf2e;color:#2a0509}.tabs select{margin-left:auto;border-color:#ffeec455;flex:0 1 112px;padding:6px 8px}body.person .tabs{display:none}#tlogo{margin-left:auto;flex:none;display:block;height:44px}#tlogo img{display:block;height:44px;width:auto}#lang2:not([hidden])+#tlogo{margin-left:8px}@media(max-width:560px){#lang2:not([hidden])+#tlogo{display:none}}@media(max-width:374px){#tlogo,#tlogo img{height:36px}.tabs button{padding:6px 9px}}
+.foot{background:#120718;color:#ffeec4;padding:36px max(5vw,16px) 120px;text-align:center}.foot .in{max-width:760px}.foot a{color:#f9bf2e}.foot img{display:block;margin:0 auto 16px;width:210px;height:auto}.foot .row{justify-content:center;gap:4px 22px}.foot .row a,.foot summary{min-height:44px;display:inline-flex;align-items:center}.foot details{border-top:1px solid #ffeec433;margin-top:10px;text-align:left}.foot summary{font-weight:700;cursor:pointer;width:100%}.foot summary::before{content:'+';width:22px;font-size:20px}.foot details[open] summary::before{content:'−'}.foot details p{margin:0 0 12px;max-width:70ch}#cpl{margin-top:18px}
 body.learn>section:not(.sch),body.learn>header{display:none}body:not(.learn) .sch{display:none}
 </style>
 <style>
@@ -27,7 +28,7 @@ body.learn>section:not(.sch),body.learn>header{display:none}body:not(.learn) .sc
 #dgo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}#dgo button{font-size:15px;line-height:1.2;padding:6px 8px;border-color:#3d071055}#dpan a{color:#b0101f;font-weight:700;display:inline-block;margin-top:12px}
 </style>
 <div id="duurve"><section id="dpan" role="dialog" aria-labelledby="dt" hidden><button id="dx">✕</button><h2 id="dt"></h2><div id="dlog" aria-live="polite"></div><form id="dask" autocomplete="off"><input id="dqn" maxlength="140" enterkeyhint="send"><button id="dsend"></button></form><div id="dgo"></div><a href="https://www.duurvextech.com/" target="_blank" rel="noopener">www.duurvextech.com</a></section><button id="dfab" aria-haspopup="dialog" aria-expanded="false" aria-controls="dpan"><picture><source srcset="duurve.png" media="(prefers-reduced-motion: reduce)"><img src="duurve.gif" alt="" width="88" height="89"></picture><span id="dlab"></span></button></div>
-<nav class="tabs"><button id="tab0"></button><button id="tab1"></button><select id="lang2" hidden></select></nav>
+<nav class="tabs"><button id="tab0"></button><button id="tab1"></button><select id="lang2" hidden></select><a id="tlogo" href="https://www.duurvextech.com/" aria-label="DuurveX-Tech"><img src="logo.png" alt="DuurveX-Tech" width="89" height="46"></a></nav>
 
 <style>
 .hero{--ink:#ffeec4;--kum:#f9bf2e;--line:#ffeec455;--bg:#1a0820;position:relative;height:calc(100vh - 60px);height:calc(100svh - 60px);min-height:520px;max-height:1100px;background:#120718;color:var(--ink);overflow:hidden}
@@ -62,7 +63,7 @@ body:not(.person) #title{display:none}
 @media(max-width:640px){.live{grid-template-columns:minmax(0,1fr)}#dial{max-width:330px}}
 </style>
 <header class="band top"><div class="in">
- <div class="head"><h1 id="title">Duurve Bhavishya</h1>
+ <div class="head"><h1 id="title">Duurve Panchanga</h1>
   <div class="row"><div class="pk top-pk"><input id="tcity" role="combobox" aria-expanded="false" aria-controls="tlist" aria-autocomplete="list" autocomplete="off" autocapitalize="words" spellcheck="false"><div id="tlist" role="listbox" hidden></div><select id="place" hidden></select></div>
   <select id="lang" aria-label="Language"></select></div></div>
  <form id="custom" class="row" hidden style="margin-top:12px"><input id="clat" type="number" step="any" min="-66" max="66" placeholder="Latitude" aria-label="Latitude" required style="width:130px"><input id="clon" type="number" step="any" min="-180" max="180" placeholder="Longitude" aria-label="Longitude" required style="width:130px"><input id="ctz" list="tzs" placeholder="Time zone" aria-label="Time zone" required style="width:210px"><datalist id="tzs"></datalist><button>Use place</button><span id="cerr" role="alert"></span></form>
@@ -236,7 +237,9 @@ body.person .main,body.person .live,body.person #bfind,body.person #borr,body.pe
 
 <script src="astronomy.js"></script>
 <script src="store.js"></script>
-<footer style="background:#120718;color:#ffeec4;padding:22px max(5vw,16px);text-align:center">Duurve Bhavishya · <a href="https://www.duurvextech.com/" style="color:#f9bf2e">DuurveX-Tech</a></footer>
+<footer class="foot"><div class="in"><a href="https://www.duurvextech.com/"><img src="logo.png" alt="DuurveX-Tech" width="480" height="248" loading="lazy"></a>
+ <div class="row"><a href="https://www.duurvextech.com/">www.duurvextech.com</a><a href="mailto:contact@duurvextech.com">contact@duurvextech.com</a></div>
+ <details id="privacy"><summary id="pvh"></summary><div id="pvt"></div></details><details id="copyright"><summary id="cph"></summary><div id="cpt"></div></details><p id="cpl"></p></div></footer>
 <script src="engine.js"></script>
 <script src="bhavishya.js"></script>
 <script src="jataka.js"></script>
@@ -505,7 +508,7 @@ function jatImage() { // one tall page, drawn in fixed light colours so it print
   let y = 1190; t(T('Grahas at birth', 'ಜನ್ಮಕಾಲದ ಗ್ರಹಸ್ಥಿತಿ'), 60, y, 800, 28, RED); t(T('Vimshottari dashas', 'ವಿಂಶೋತ್ತರಿ ದಶೆಗಳು'), 720, y, 800, 28, RED);
   ch.forEach((p, g) => { const Y = y + 44 + g * 44; t(plain(N.gr[g]) + (p.retro && g < 7 ? T(' (R)', ' (ವ)') : ''), 60, Y, 700, 23, INK, 'left', 145); t(plain(N.rasi[p.sign]) + ' ' + deg(p.deg), 212, Y, 500, 23, INK, 'left', 215); t(plain(N.nak[p.nak]) + ' ' + p.pada, 435, Y, 500, 23, INK, 'left', 245) });
   b.dashas.slice(0, 9).forEach((d, i) => { const Y = y + 44 + i * 44, on = now() >= d.start && now() < d.end; t(plain(lord(d.d)), 720, Y, 700, 23, on ? RED : INK); t(sd(Math.max(d.start, b.J), 1) + ' – ' + sd(d.end, 1), 850, Y, on ? 700 : 500, 23, on ? RED : INK, 'left', 330) });
-  t('Duurve Bhavishya · ' + T(S.mode === 'book' ? 'Surya Siddhanta Sun and Moon, other grahas modern (Lahiri)' : 'Drik, Lahiri ayanamsa', S.mode === 'book' ? 'ಸೂರ್ಯಸಿದ್ಧಾಂತ ರವಿ-ಚಂದ್ರ, ಇತರ ಗ್ರಹ ಲಾಹಿರಿ' : 'ದೃಕ್, ಲಾಹಿರಿ'), 60, 1700, 500, 20); return c;
+  t('Duurve Panchanga · ' + T(S.mode === 'book' ? 'Surya Siddhanta Sun and Moon, other grahas modern (Lahiri)' : 'Drik, Lahiri ayanamsa', S.mode === 'book' ? 'ಸೂರ್ಯಸಿದ್ಧಾಂತ ರವಿ-ಚಂದ್ರ, ಇತರ ಗ್ರಹ ಲಾಹಿರಿ' : 'ದೃಕ್, ಲಾಹಿರಿ'), 60, 1700, 500, 20); return c;
 }
 let DL = null; const hostUse = globalThis.duurve?.use; if (hostUse) Promise.resolve(hostUse('downloads')).then(d => { DL = d; if (S.D != null) drawJat() }).catch(() => {});
 
@@ -651,6 +654,16 @@ let solL = null;
 function shot(i, n) { // the studio tour: n is the shot number, -1 when it ends
   const on = n >= 0; $('hero').classList.toggle('film', on); document.documentElement.style.overflow = on ? 'hidden' : ''; $('fcap').hidden = !on; $('fx').hidden = !on; if (!on) { solInfo(); tone(); $('stu').focus({ preventScroll: true }); return }
   const b = i == null ? null : BODY[i]; $('fc1').textContent = b ? plain(bodyN(i)) : n ? T('This is our sky', 'ಇದು ನಮ್ಮ ಆಕಾಶ') : T('Soura Mandala', 'ಸೌರ ಮಂಡಲ'); $('fc2').textContent = b ? plain(b) : n ? T('The panchanga is how we read it.', 'ಅದನ್ನು ಓದುವ ವಿಧಾನವೇ ಪಂಚಾಂಗ.') : ''; $('fcap').style.animation = 'none'; void $('fcap').offsetWidth; $('fcap').style.animation = ''; tone();
+}
+function drawFoot() {
+  const local = !!globalThis.duurve?.local, para = a => a.map(([e, k]) => `<p>${T(e, k)}</p>`).join('');
+  $('pvh').textContent = T('Privacy', 'ಗೌಪ್ಯತೆ'); $('cph').textContent = T('Copyright', 'ಹಕ್ಕುಸ್ವಾಮ್ಯ'); $('cpl').textContent = `© ${new Date().getFullYear()} DuurveX-Tech. ${T('All rights reserved.', 'ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.')}`;
+  $('pvt').innerHTML = para([
+    local ? ['There is no sign-in, no advertising and no visitor tracking on this page.', 'ಈ ಪುಟದಲ್ಲಿ ಸೈನ್ ಇನ್, ಜಾಹೀರಾತು, ಸಂದರ್ಶಕರ ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.'] : ['There is no advertising and no visitor tracking on this page.', 'ಈ ಪುಟದಲ್ಲಿ ಜಾಹೀರಾತು, ಸಂದರ್ಶಕರ ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.'],
+    local ? ['Family names, birth details, notes, your settings and your scores are saved only in this browser on this device. They are not sent to DuurveX-Tech. To remove them, delete the person’s page or clear this site’s data in your browser.', 'ಕುಟುಂಬದ ಹೆಸರು, ಜನ್ಮ ವಿವರ, ಟಿಪ್ಪಣಿ, ಆಯ್ಕೆಗಳು, ಅಂಕಗಳು ಈ ಸಾಧನದ ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ. DuurveX-Tech ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ. ತೆಗೆಯಲು ಆ ವ್ಯಕ್ತಿಯ ಪುಟ ಅಳಿಸಿ ಅಥವಾ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಈ ತಾಣದ ಡೇಟಾ ಅಳಿಸಿ.'] : ['Family pages can be seen by the people the owner has invited. Other birth details, settings and scores are saved only in this browser.', 'ಕುಟುಂಬದ ಪುಟಗಳನ್ನು ಮಾಲೀಕರು ಆಹ್ವಾನಿಸಿದವರು ನೋಡಬಹುದು. ಉಳಿದ ವಿವರಗಳು ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ.'],
+    ['Questions to Ask Duurve are answered inside this page and are not saved or sent. The concern you choose for parihara is not saved either.', 'ದೂರ್ವೆಗೆ ಕೇಳುವ ಪ್ರಶ್ನೆಗಳಿಗೆ ಈ ಪುಟದೊಳಗೇ ಉತ್ತರ ಸಿಗುತ್ತದೆ; ಅವನ್ನು ಉಳಿಸುವುದಿಲ್ಲ, ಕಳುಹಿಸುವುದಿಲ್ಲ. ಪರಿಹಾರಕ್ಕೆ ಆರಿಸಿದ ಸಮಸ್ಯೆಯೂ ಉಳಿಯುವುದಿಲ್ಲ.'],
+    local ? ['Like any website, our hosting company receives your internet address when the page loads. For languages other than English and Kannada, the lettering comes from Google Fonts, which also receives it.', 'ಯಾವುದೇ ತಾಣದಂತೆ, ಪುಟ ತೆರೆದಾಗ ನಮ್ಮ ಹೋಸ್ಟಿಂಗ್ ಸಂಸ್ಥೆಗೆ ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ವಿಳಾಸ ತಿಳಿಯುತ್ತದೆ. ಇಂಗ್ಲಿಷ್, ಕನ್ನಡ ಬಿಟ್ಟು ಇತರ ಭಾಷೆಗಳ ಅಕ್ಷರಗಳು Google Fonts ನಿಂದ ಬರುತ್ತವೆ; ಅವರಿಗೂ ಅದು ತಿಳಿಯುತ್ತದೆ.'] : ['The lettering comes from Google Fonts, which receives your internet address when the page loads.', 'ಅಕ್ಷರಗಳು Google Fonts ನಿಂದ ಬರುತ್ತವೆ; ಪುಟ ತೆರೆದಾಗ ಅವರಿಗೆ ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ವಿಳಾಸ ತಿಳಿಯುತ್ತದೆ.']]) + `<p>${T('Questions about privacy: ', 'ಗೌಪ್ಯತೆಯ ಪ್ರಶ್ನೆಗಳಿಗೆ: ')}<a href="mailto:contact@duurvextech.com">contact@duurvextech.com</a></p>`;
+  $('cpt').innerHTML = para([['Duurve Panchanga, the Duurve character, the DuurveX-Tech name and logo, and the text and artwork on this page belong to DuurveX-Tech. Please ask before copying or reusing them.', 'ದೂರ್ವೆ ಪಂಚಾಂಗ, ದೂರ್ವೆ ಪಾತ್ರ, DuurveX-Tech ಹೆಸರು ಮತ್ತು ಲೋಗೋ, ಈ ಪುಟದ ಬರಹ ಮತ್ತು ಚಿತ್ರಗಳು DuurveX-Tech ಗೆ ಸೇರಿವೆ. ನಕಲು ಅಥವಾ ಮರುಬಳಕೆಗೆ ಮುನ್ನ ಅನುಮತಿ ಕೇಳಿ.'], ['Some parts belong to others and are used under their own licences: place names from GeoNames (CC BY 4.0), planet positions from Astronomy Engine by Don Cross (MIT) and the Anek typeface by Ek Type (Open Font License).', 'ಕೆಲವು ಭಾಗಗಳು ಇತರರವು, ಅವರ ಪರವಾನಗಿಯಂತೆ ಬಳಸಲಾಗಿದೆ: ಸ್ಥಳಗಳ ಹೆಸರು GeoNames (CC BY 4.0), ಗ್ರಹ ಸ್ಥಾನ Don Cross ಅವರ Astronomy Engine (MIT), ಅಕ್ಷರ ವಿನ್ಯಾಸ Ek Type ನ Anek (Open Font License).']]);
 }
 function drawDuurve() { // Ask Duurve: answers looked up from this page's own calculations and notes
   $('dfab').setAttribute('aria-label', T('Ask Duurve', 'ದೂರ್ವೆಯನ್ನು ಕೇಳಿ')); $('dlab').textContent = T('Ask Duurve', 'ಕೇಳಿ'); $('dx').setAttribute('aria-label', T('Close', 'ಮುಚ್ಚಿ')); $('dt').textContent = T('Ask Duurve', 'ದೂರ್ವೆಯನ್ನು ಕೇಳಿ'); $('dqn').placeholder = T('When is Ugadi?', 'ಯುಗಾದಿ ಯಾವಾಗ?'); $('dqn').setAttribute('aria-label', T('Your question', 'ನಿಮ್ಮ ಪ್ರಶ್ನೆ')); $('dsend').textContent = T('Ask', 'ಕೇಳಿ');
@@ -819,7 +832,7 @@ function drawLab() {
   drawOrb(); tonight(); drawGuess(); drawGap(); drawMoon(); drawTest();
 }
 function drawText() {
-  document.documentElement.lang = S.lang; $('title').textContent = T('Duurve Bhavishya', 'ದೂರ್ವೆ ಭವಿಷ್ಯ'); $('today').textContent = T('Today', 'ಇಂದು');
+  document.documentElement.lang = S.lang; $('title').textContent = T('Duurve Panchanga', 'ದೂರ್ವೆ ಪಂಚಾಂಗ'); $('today').textContent = T('Today', 'ಇಂದು');
   $('lang').innerHTML = I18N.LANGS.map(([k, n]) => `<option value="${k}">${n}</option>`).join(''); $('lang').value = S.lang;
   const ff = I18N.FONT[S.lang]; if (ff && !document.querySelector(`link[data-f="${ff}"]`)) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.dataset.f = ff; l.href = 'https://fonts.googleapis.com/css2?family=' + ff.replace(' ', '+') + ':wght@400;500;600;700;800&display=swap'; document.head.append(l) } document.body.style.fontFamily = ff ? `"Anek Kannada","${ff}",system-ui,sans-serif` : '';
   for (const k of ['book', 'drik']) $('m-' + k).setAttribute('aria-pressed', S.mode === k); $('m-drik').disabled = !hasAE;
@@ -830,7 +843,7 @@ function drawText() {
   $('how').innerHTML = `<ul>${REF.map(([u, e, k]) => `<li>${u ? `<a href="${u}">${T(e, k)}</a>` : T(e, k)}</li>`).join('')}</ul><p>${T('Our own calculation, made to follow the method of the Sringeri panchangas above. For vrata, shraddha and muhurta days, the printed panchanga and your priest have the final word.', 'ಮೇಲಿನ ಶೃಂಗೇರಿ ಪಂಚಾಂಗಗಳ ಪದ್ಧತಿಯನ್ನು ಅನುಸರಿಸಿ ನಾವೇ ಮಾಡಿದ ಗಣಿತ. ವ್ರತ, ಶ್ರಾದ್ಧ, ಮುಹೂರ್ತಗಳಿಗೆ ಮುದ್ರಿತ ಪಂಚಾಂಗ ಮತ್ತು ಪುರೋಹಿತರ ಮಾತೇ ಅಂತಿಮ.')}</p>`;
   $('place').innerHTML = PL.map(p => `<option>${esc(p.n)}</option>`).join('') + `<option value="*">${T('Other place…', 'ಬೇರೆ ಸ್ಥಳ…')}</option>`; $('place').value = S.place; $('tcity').setAttribute('aria-label', T('Place', 'ಸ್ಥಳ')); topName();
 }
-function drawAll() { S.D ??= civil(now()); drawText(); drawDay(); drawBh(); drawCal(); drawFest(); drawSky(); drawWhy(); drawSci(); drawLab(); drawSol(); drawSchool(); drawDuurve() }
+function drawAll() { S.D ??= civil(now()); drawText(); drawDay(); drawBh(); drawCal(); drawFest(); drawSky(); drawWhy(); drawSci(); drawLab(); drawSol(); drawSchool(); drawDuurve(); drawFoot() }
 const all = () => { save(); drawAll(); drawLive(); drawFam() };
 const go = D => { S.D = Math.max(-25567, Math.min(376564, D)); S.cal = null; drawDay(); drawBh(); drawCal(); drawFest(); drawSky(); drawWhy() };
 $('lang').onchange = e => { S.lang = e.target.value; all() };
