@@ -118,7 +118,7 @@ const F = [
 ['Swarna Gauri Vrata','ಸ್ವರ್ಣಗೌರೀ ವ್ರತ',5,3,'u'],['Ganesha Chaturthi','ಗಣೇಶ ಚತುರ್ಥಿ',5,4,'m'],['Rishi Panchami','ಋಷಿ ಪಂಚಮಿ',5,5,'m'],['Ananta Chaturdashi','ಅನಂತ ಚತುರ್ದಶಿ',5,14,'u'],['Mahalaya Amavasya','ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ',5,30,'a'],
 ['Navaratri begins','ನವರಾತ್ರಿ ಆರಂಭ',6,1,'u'],['Durgashtami','ದುರ್ಗಾಷ್ಟಮಿ',6,8,'u'],['Mahanavami, Ayudha Puja','ಮಹಾನವಮಿ, ಆಯುಧಪೂಜೆ',6,9,'ua'],['Vijayadashami','ವಿಜಯದಶಮಿ',6,10,'ua'],['Naraka Chaturdashi','ನರಕ ಚತುರ್ದಶಿ',6,29,'d'],['Deepavali Lakshmi Puja','ದೀಪಾವಳಿ ಲಕ್ಷ್ಮೀಪೂಜೆ',6,30,'p'],
 ['Bali Padyami','ಬಲಿಪಾಡ್ಯಮಿ',7,1,'a'],['Tulasi Puja','ತುಳಸೀ ಪೂಜೆ',7,12,'p'],['Kartika Purnima','ಕಾರ್ತಿಕ ಪೂರ್ಣಿಮಾ',7,15,'u'],
-['Subrahmanya Shashthi','ಸುಬ್ರಹ್ಮಣ್ಯ ಷಷ್ಠಿ',8,6,'u'],['Gita Jayanti','ಗೀತಾ ಜಯಂತಿ',8,11,'u'],['Hanumad Vrata','ಹನುಮದ್ವ್ರತ',8,13,'u'],['Dattatreya Jayanti','ದತ್ತಾತ್ರೇಯ ಜಯಂತಿ',8,15,'up'],
+['Subrahmanya Shashthi','ಸುಬ್ರಹ್ಮಣ್ಯ ಷಷ್ಠಿ',8,6,'u'],['Gita Jayanti','ಗೀತಾ ಜಯಂತಿ',8,11,'u'],['Hanumad Vrata','ಹನುಮದ್ವ್ರತ',8,13,'u'],['Dattatreya Jayanti','ದತ್ತಾತ್ರೇಯ ಜಯಂತಿ',8,15,'p'],
 ['Vasanta Panchami','ವಸಂತ ಪಂಚಮಿ',10,5,'m'],['Ratha Saptami','ರಥ ಸಪ್ತಮಿ',10,7,'d'],['Maha Shivaratri','ಮಹಾ ಶಿವರಾತ್ರಿ',10,29,'n'],['Holi (Kamadahana)','ಹೋಳಿ ಹುಣ್ಣಿಮೆ',11,15,'p']];
 // the part of the day a tithi must cover; the day it covers most of wins
 const M1 = 1 / 1440, day5 = (d, a, b) => [d.rise + (d.set - d.rise) * a, d.rise + (d.set - d.rise) * b];
