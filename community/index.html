@@ -981,5 +981,6 @@ section.block .wrap{padding-block:96px}
 })();
 </script>
 <script src="/pocket-guide.js" defer></script>
+<script>/* analytics: app download + contact clicks */document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!window.gtag)return;var h=a.href||"";try{if(/play\.google\.com\/store\/apps\/details/.test(h)){var c=a.closest(".dl-app,.prod,.app,article,section"),n=c&&c.querySelector("h3,h1");gtag("event","app_download_click",{app_id:(h.match(/id=([\w.]+)/)||[])[1]||"",app_name:n?n.textContent.trim():"",store:"google_play",page_path:location.pathname});}else if(/^mailto:contact@duurvextech\.com/i.test(h)){gtag("event","contact_email_click",{page_path:location.pathname});}}catch(_){}},true);</script>
 </body>
 </html>
