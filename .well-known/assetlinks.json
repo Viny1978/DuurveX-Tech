@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.duurvextech.duurvebhavishya",
+      "sha256_cert_fingerprints": [
+        "95:D2:C1:0D:5E:A7:A2:32:A4:05:34:40:A1:3A:B5:1B:94:08:09:91:A7:71:25:43:37:34:17:4A:8A:31:D9:5B",
+        "76:FC:7F:BB:7F:4B:FF:89:F9:CF:C0:E1:D7:71:C0:43:4C:2F:68:CB:06:A6:44:71:D0:7B:4E:B4:08:31:A4:90",
+        "B6:FB:F9:6E:02:4A:21:D6:B3:46:3B:9A:39:25:32:A8:2A:6E:46:19:72:06:8F:8E:8B:86:D6:9A:3B:C6:B0:5D",
+        "CB:EC:38:22:0F:FC:CB:09:33:3C:03:E6:21:08:60:CE:AE:92:DA:02:6C:35:14:02:B2:0A:5E:D9:12:EF:CA:3A"
+      ]
+    }
+  }
+]
