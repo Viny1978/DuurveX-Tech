@@ -1,1 +1,70 @@
-{"name": "Duurve Bhavishya", "short_name": "Duurve", "start_url": "./", "display": "standalone", "background_color": "#120718", "theme_color": "#120718", "icons": [{"src": "duurve.png", "sizes": "180x182", "type": "image/png"}]}
+{
+ "id": "/duurve-bhavishya/",
+ "name": "Duurve Bhavishya",
+ "short_name": "Duurve",
+ "description": "Daily panchanga, festivals, jataka, bhavishya and a 3D sky, based on the Sringeri Panchanga. In Kannada, English and seven more languages.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "/duurve-bhavishya/",
+ "scope": "/duurve-bhavishya/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#120718",
+ "theme_color": "#120718",
+ "categories": [
+  "lifestyle",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/duurve-bhavishya/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/duurve-bhavishya/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/duurve-bhavishya/icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/duurve-bhavishya/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "/duurve-bhavishya/shots/1.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/duurve-bhavishya/shots/2.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/duurve-bhavishya/shots/3.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/duurve-bhavishya/shots/4.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow"
+  }
+ ]
+}
